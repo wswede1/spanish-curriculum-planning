@@ -1,0 +1,95 @@
+HOY ES {{ lesson.date if lesson.date else "[FECHA]" }}
+
+**Unidad:** {{ lesson.unit }} | **Lección:** {{ lesson.lesson_number }}
+
+---
+
+## 🎯 Objetivos / Objectives
+
+{% for obj in lesson.objectives -%}
+▪ {{ obj.can_do }}
+{% endfor %}
+
+**Essential Question (LEQ):**
+{{ lesson.essential_question }}
+
+---
+
+## 📚 Estructuras Objetivo / Target Structures
+
+*Grammar emerges from meaningful communication*
+
+{% for grammar in lesson.target_grammar -%}
+▪ {{ grammar }}
+{% endfor %}
+
+## 📖 Vocabulario / Vocabulary
+
+{% for vocab in lesson.vocabulary_focus -%}
+▪ {{ vocab }}
+{% endfor %}
+
+---
+
+## 📅 Actividades / Activities
+
+### 1. {{ lesson.warm_up.title }} ({{ lesson.warm_up.duration_min }} min)
+{% if lesson.warm_up.auto_gradable %}*Auto-graded*{% endif %}{% if lesson.warm_up.ai_feedback_enabled %} | *AI Feedback*{% endif %}
+
+**Qué vamos a hacer:**
+{{ lesson.warm_up.description }}
+
+**Instrucciones:**
+{{ lesson.warm_up.instructions_students }}
+
+**Materiales:**
+{% for material in lesson.warm_up.materials -%}
+▪ {{ material }}
+{% endfor %}
+
+---
+
+{% for activity in lesson.activities %}
+{% if activity.station_number %}
+### Estación {{ activity.station_number }}: {{ activity.title }} ({{ activity.duration_min }} min)
+{% else %}
+### {{ loop.index + 1 }}. {{ activity.title }} ({{ activity.duration_min }} min)
+{% endif %}
+{% if activity.auto_gradable %}*Auto-graded*{% endif %}{% if activity.ai_feedback_enabled %} | *AI Feedback*{% endif %}
+
+**Qué vamos a hacer:**
+{{ activity.description }}
+
+**Instrucciones:**
+{{ activity.instructions_students }}
+
+{% if activity.materials %}
+**Materiales:**
+{% for material in activity.materials -%}
+▪ {{ material }}
+{% endfor %}
+{% endif %}
+
+---
+
+{% endfor %}
+
+### Salida / Closure: {{ lesson.closure.title }} ({{ lesson.closure.duration_min }} min)
+{% if lesson.closure.auto_gradable %}*Auto-graded*{% endif %}{% if lesson.closure.ai_feedback_enabled %} | *AI Feedback*{% endif %}
+
+**Qué vamos a hacer:**
+{{ lesson.closure.description }}
+
+**Instrucciones:**
+{{ lesson.closure.instructions_students }}
+
+---
+
+## 🌎 Conexión Cultural / Cultural Connection
+
+{{ lesson.cultural_connection }}
+
+---
+
+*Duración total: {{ lesson.total_duration_min }} minutos*
+

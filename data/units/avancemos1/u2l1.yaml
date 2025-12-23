@@ -1,0 +1,502 @@
+# Avancemos 1 - Unidad 2, Leccion 1
+# Theme: We are students - School schedules and obligations
+# Grammar: tener, tener que, -ar verbs, telling time
+# Class Duration: 90 minutes
+# Pedagogical Framework: Make it Stick learning science + Identity-centered pedagogy
+
+unit:
+  title: "Unidad 2: En la escuela"
+  level: 1
+  unit_number: "2.1"
+  duration_weeks: 2
+  thematic_question: "Como es la experiencia escolar en diferentes culturas?"
+
+lessons:
+  - number: "2.1.1"
+    title: "Somos estudiantes: Mi horario escolar"
+    essential_question: "Como es MI dia escolar? Que tengo que hacer como estudiante?"
+    target_grammar:
+      - "tener (to have)"
+      - "tener que + infinitive (to have to do)"
+      - "present tense of -ar verbs (estudiar, hablar, escuchar, etc.)"
+      - "telling time (a las..., y cuarto, y media, menos cuarto)"
+    vocabulary:
+      - las matemáticas
+      - las ciencias
+      - el inglés
+      - el arte
+      - la historia
+      - el español
+      - la computación
+      - el horario
+      - la hora
+      - el minuto
+      - a las...
+      - de la mañana/tarde/noche
+      - siempre
+      - nunca
+      - muchas veces
+      - de vez en cuando
+      - todos los días
+      - tomar apuntes
+      - sacar una buena nota
+      - sacar una mala nota
+      - usar la computadora
+      - estudiar
+    cultural_connection: "Compare school schedules, uniforms, and course requirements in Mexico and Dominican Republic. Explore Mexican muralists (Diego Rivera, José Orozco, David Alfaro Siqueiros) and their connection to education."
+    
+    objectives:
+      - can_do: "I can describe my school schedule and tell time"
+        proficiency_level: "Novice Mid"
+        mode: "Interpersonal"
+      - can_do: "I can say what I have and what I have to do as a student"
+        proficiency_level: "Novice Mid"
+        mode: "Interpersonal"
+      - can_do: "I can understand descriptions of school schedules from Spanish-speaking countries"
+        proficiency_level: "Novice Mid"
+        mode: "Interpretive"
+      - can_do: "I can share my daily school routine using -ar verbs and frequency expressions"
+        proficiency_level: "Novice Mid"
+        mode: "Presentational"
+
+    warm_up:
+      name: "Entrada: Kahoot - Practica de recuperacion"
+      type: "warm-up"
+      duration_min: 10
+      description: "Kahoot retrieval practice reviewing vocabulary and structures from previous lessons/units. Students recall without notes (desirable difficulty)."
+      materials:
+        - "Kahoot game (pre-created with 15-20 questions)"
+        - "Student devices (phones/tablets)"
+        - "Projector for game display"
+      teacher_instructions: |
+        MAKE IT STICK: Retrieval Practice
+        Scaffolding Sequence:
+        1. I Do: Model first question - "Remember, we're recalling from memory, no notes!"
+        2. We Do: First 3 questions together - pause to discuss strategies
+        3. You Do: Independent play
+        
+        Question Types (scaffolded progression):
+        - Level 1 (Observation/Recall): "What does 'la escuela' mean?" (recognition)
+        - Level 2 (Pattern Recognition): "Which word means 'library'?" (matching)
+        - Level 3 (Application): "Complete: Yo ___ a la escuela" (fill-in)
+        - Level 4 (Elaboration): "Why do we use 'a la' instead of 'a el'?" (explanation)
+        
+        Include questions from:
+        - Previous unit vocabulary (spaced repetition)
+        - Basic greetings and introductions
+        - Numbers 1-100
+        - Days of the week
+        
+        After game: "What strategies helped you remember? What was challenging?"
+        (Reflection/metacognition moment)
+      student_instructions: |
+        Abre Kahoot en tu dispositivo.
+        1. Entra al juego con el codigo
+        2. Responde las preguntas - NO uses tus apuntes (retrieval practice)
+        3. Piensa: Que estrategias te ayudan a recordar?
+      auto_gradable: true
+      ai_feedback: false
+      heritage_differentiation: "Heritage speakers answer extended explanation questions: 'Explain why...' or 'Describe the difference between...' requiring complete sentences in Spanish"
+
+    activities:
+      - name: "Descubrimiento: El horario de Pablo"
+        type: "input"
+        duration_min: 15
+        description: "Students analyze Pablo's school schedule to discover tener/tener que patterns through guided questioning. Make it Stick: Elaboration and Generation."
+        materials:
+          - "Pablo's schedule handout (visual with times and classes)"
+          - "Graphic organizer (T-chart: tener vs tener que)"
+          - "Anchor chart paper"
+        teacher_instructions: |
+          MAKE IT STICK: Elaboration, Generation, Pattern Discovery
+          
+          Scaffolded Questioning Sequence (I Do → We Do → You Do Together):
+          
+          Level 1: Observation (Retrieval Practice)
+          - "What do you see in Pablo's schedule?" (students list without notes)
+          - "What times do you notice?" (recall time vocabulary)
+          
+          Level 2: Pattern Recognition (Interleaving)
+          - "Look at these sentences: 'Pablo tiene la clase de matemáticas' and 'Pablo tiene que estudiar.' What's different?"
+          - "When do we use 'tiene' vs 'tiene que'?" (guide discovery)
+          - "What patterns do you see with time expressions?" (a las..., de la mañana)
+          
+          Level 3: Application (Generation)
+          - "How would you say 'I have math class at 7:00'?"
+          - "How would you say 'I have to study'?"
+          - "Create your own sentence about Pablo's schedule"
+          
+          Level 4: Elaboration (Deep Understanding)
+          - "Why do you think Pablo uses 'tiene que' for studying but 'tiene' for classes?"
+          - "Explain in your own words: What's the difference between tener and tener que?"
+          - "How does this connect to your own school experience?"
+          
+          Process:
+          1. Display Pablo's schedule, students observe silently (2 min)
+          2. Pairs discuss: "What do you notice?" (3 min)
+          3. Whole class shares observations, teacher records on anchor chart (5 min)
+          4. Guided pattern discovery: tener vs tener que (3 min)
+          5. Students create 2 sentences about their own schedule (2 min)
+          
+          Reflection: "What helped you understand the pattern?" (metacognition)
+        student_instructions: |
+          Analiza el horario de Pablo.
+          
+          Con tu companero:
+          1. Observa: Que ves? (sin apuntes - retrieval practice)
+          2. Identifica patrones: Cuando usa "tiene" vs "tiene que"?
+          3. Aplica: Crea 2 oraciones sobre TU horario usando tener/tener que
+          4. Explica: Por que usas "tener" en una y "tener que" en la otra?
+        auto_gradable: false
+        ai_feedback: false
+        heritage_differentiation: "Heritage speakers analyze subtle differences: 'tener clase' vs 'tener que estudiar' and explain when to use each. They also identify regional variations in time expressions (e.g., 'a las siete en punto' vs 'a las siete')"
+
+      - name: "Vocabulario: Quizlet Live - Las materias y el tiempo"
+        type: "input"
+        duration_min: 15
+        description: "Quizlet Live vocabulary practice with school subjects and time expressions. Make it Stick: Spaced Repetition and Retrieval Practice."
+        materials:
+          - "Quizlet Live set (pre-created with 20-25 terms)"
+          - "Student devices"
+          - "Projector for game display"
+        teacher_instructions: |
+          MAKE IT STICK: Spaced Repetition, Retrieval Practice
+          
+          Scaffolding Sequence:
+          Visual → Spanish Word → English → Use in Context
+          
+          Round 1 (5 min): Recognition
+          - Teams match Spanish terms to English
+          - Include terms from previous units (spaced repetition)
+          - Focus: School subjects, basic time expressions
+          
+          Round 2 (5 min): Application
+          - Match terms to images/context sentences
+          - "Which subject is this?" (showing math problem)
+          - "What time expression fits here?" (completing sentence)
+          
+          Round 3 (5 min): Generation
+          - Teams create sentences using vocabulary
+          - "Use 'matemáticas' and 'a las siete' in a sentence"
+          - Share best sentences with class
+          
+          Vocabulary Set Includes:
+          - School subjects: matemáticas, ciencias, inglés, arte, historia, español, computación
+          - Time: la hora, el minuto, a las..., de la mañana/tarde/noche
+          - Frequency: siempre, nunca, muchas veces, de vez en cuando, todos los días
+          - Activities: tomar apuntes, sacar una buena nota, estudiar, usar la computadora
+          
+          Spaced Repetition: Include 5-7 terms from Unit 1 (greetings, numbers, days)
+          
+          After game: "Which words were easiest to remember? Why?" (reflection)
+        student_instructions: |
+          Juega Quizlet Live con tu equipo.
+          1. Forma equipos de 4-5 personas
+          2. Empareja los terminos (visual → español → ingles → uso)
+          3. Crea oraciones usando el vocabulario nuevo
+          4. Reflexiona: Que palabras fueron mas faciles de recordar?
+        auto_gradable: true
+        ai_feedback: false
+        heritage_differentiation: "Heritage speakers focus on advanced vocabulary: 'optativas' (electives), 'requisitos' (requirements), idiomatic expressions like 'a primera hora' (first period), and regional variations in subject names"
+
+    stations:
+      - name: "Estacion 1: Kagan RoundRobin - tener y tener que"
+        duration_min: 10
+        description: "Kagan RoundRobin structure for practicing tener/tener que. Students take turns creating sentences. Make it Stick: Interleaving (mix tener possession with tener que obligation)."
+        materials:
+          - "Sentence starter cards"
+          - "Timer"
+          - "Response sheet for each group"
+        teacher_instructions: |
+          MAKE IT STICK: Interleaving, Retrieval Practice
+          
+          Kagan RoundRobin Structure:
+          1. Groups of 4 sit in circle
+          2. Each student takes turn (clockwise)
+          3. Time limit: 30 seconds per turn
+          4. No repeats - must create new sentence
+          
+          Scaffolding Sequence:
+          Round 1 (3 min): I Do/We Do - Model first round
+          - Teacher models: "Tengo la clase de matematicas a las ocho"
+          - Next student: "Tengo que estudiar matematicas"
+          - Continue around circle
+          
+          Round 2 (4 min): You Do Together - Independent practice
+          - Students continue with sentence starters
+          - Interleaving: Mix tener (possession) with tener que (obligation)
+          - Prompts: "I have...", "I have to...", "We have...", "We have to..."
+          
+          Round 3 (3 min): Challenge Round
+          - Add time expressions: "a las...", "de la mañana"
+          - Add frequency: "siempre", "nunca", "muchas veces"
+          
+          Sentence Starters Provided:
+          - Tengo la clase de...
+          - Tengo que...
+          - Nosotros tenemos...
+          - Nosotros tenemos que...
+          - A las... tengo...
+          - Siempre tengo que...
+          
+          Monitor and provide feedback on accuracy.
+          Reflection: "Which was easier - tener or tener que? Why?"
+        student_instructions: |
+          Estructura Kagan RoundRobin:
+          1. Forma un circulo de 4 personas
+          2. Toma turnos (en sentido de las manecillas del reloj)
+          3. Crea una oracion usando tener o tener que
+          4. No repitas - crea una oracion nueva
+          5. Tienes 30 segundos por turno
+          
+          Ronda 1: Usa las tarjetas de inicio
+          Ronda 2: Crea oraciones originales
+          Ronda 3: Agrega expresiones de tiempo y frecuencia
+        auto_gradable: false
+        ai_feedback: false
+        heritage_differentiation: |
+          Heritage speakers use complex time expressions and multiple obligations:
+          - "Tengo que estudiar para el examen de ciencias a las ocho de la noche porque es muy dificil"
+          - Include porque (because) clauses and pero (but) connectors
+          - Use advanced vocabulary: deberes, tareas, proyectos
+          - Create compound sentences with y (and), pero (but), porque (because)
+
+      - name: "Estacion 2: Kagan Quiz-Quiz-Trade - Verbos -ar"
+        duration_min: 10
+        description: "Kagan Quiz-Quiz-Trade structure for -ar verb conjugation practice. Students quiz each other on conjugations. Make it Stick: Retrieval Practice (recall without reference) and Interleaving (mix different -ar verbs)."
+        materials:
+          - "Quiz-Quiz-Trade cards (pre-made with -ar verbs)"
+          - "Timer"
+          - "Answer key for self-check"
+        teacher_instructions: |
+          MAKE IT STICK: Retrieval Practice, Interleaving
+          
+          Kagan Quiz-Quiz-Trade Structure:
+          1. Each student gets one card with -ar verb
+          2. Stand up, hand up, pair up
+          3. Partner A quizzes Partner B (30 sec)
+          4. Partner B quizzes Partner A (30 sec)
+          5. Trade cards, find new partner
+          6. Repeat 4-5 times
+          
+          Scaffolding Sequence:
+          Level 1 (2 min): Recognition
+          - Cards show: verb + subject pronoun
+          - "How do you conjugate estudiar with yo?"
+          - Answer key visible for first round
+          
+          Level 2 (4 min): Recall (Retrieval Practice)
+          - Cards show: verb only
+          - "Conjugate estudiar for nosotros"
+          - No answer key - recall from memory
+          
+          Level 3 (4 min): Interleaving
+          - Mix different -ar verbs: estudiar, hablar, escuchar, practicar, dibujar
+          - Mix different subjects: yo, tú, él/ella, nosotros, ellos
+          - "Conjugate [verb] for [subject]"
+          
+          Verb Cards Include:
+          - estudiar, hablar, escuchar, practicar, dibujar, usar, tomar, sacar
+          
+          Monitor for accuracy and provide immediate feedback.
+          Reflection: "Which conjugations were hardest to remember? Why?"
+        student_instructions: |
+          Estructura Kagan Quiz-Quiz-Trade:
+          1. Toma una tarjeta con un verbo -ar
+          2. Levantate, levanta la mano, encuentra un companero
+          3. Tu companero te pregunta: "Como se conjuga [verbo] con [sujeto]?"
+          4. Responde (sin mirar apuntes - retrieval practice)
+          5. Tu companero te dice si esta correcto
+          6. Cambia roles
+          7. Intercambia tarjetas, encuentra nuevo companero
+          8. Repite 4-5 veces
+          
+          Niveles:
+          - Nivel 1: Tarjeta muestra verbo + sujeto
+          - Nivel 2: Tarjeta muestra solo verbo (recall from memory)
+          - Nivel 3: Mezcla verbos y sujetos diferentes (interleaving)
+        auto_gradable: false
+        ai_feedback: false
+        heritage_differentiation: |
+          Heritage speakers include irregular -ar verbs and stem-changers:
+          - jugar (u→ue), empezar (e→ie), pensar (e→ie)
+          - Include vosotros form
+          - Use verbs in complete sentences with time expressions
+          - Cards include: "Conjugate and use in a sentence about school"
+
+      - name: "Estacion 3: Creacion de horario con tener que"
+        duration_min: 10
+        description: "Students create personalized schedule using tener que. Make it Stick: Generation (original content creation). AI feedback on accuracy and naturalness."
+        materials:
+          - "Schedule template"
+          - "Chromebook/tablet for digital creation"
+          - "Target structure checklist"
+        teacher_instructions: |
+          MAKE IT STICK: Generation, Elaboration
+          
+          Scaffolding: Template → Fill-in → Create from Scratch
+          
+          I Do (2 min): Model
+          - Show example schedule with think-aloud
+          - "I put 'Tengo que estudiar matematicas a las siete' because..."
+          
+          We Do (2 min): Guided
+          - Fill in one time slot together
+          - "What class? What time? What do you have to do?"
+          
+          You Do Alone (6 min): Independent Creation
+          - Students create personalized schedule
+          - Must include: 5-6 time slots with tener que
+          - Use time expressions: a las..., de la mañana/tarde/noche
+          - Include frequency: siempre, nunca, muchas veces
+          
+          Checklist for Students:
+          - [ ] 5-6 time slots with "tener que"
+          - [ ] Time expressions included
+          - [ ] Frequency words used
+          - [ ] Complete sentences
+          
+          Submit for AI feedback on:
+          - Accuracy of tener que usage
+          - Naturalness of time expressions
+          - Appropriate use of frequency words
+          
+          Reflection: "What was easy? What was challenging?"
+        student_instructions: |
+          Crea tu horario personalizado usando "tener que".
+          
+          Pasos:
+          1. Usa la plantilla o crea digitalmente
+          2. Completa 5-6 horarios con "tengo que..."
+          3. Incluye expresiones de tiempo (a las..., de la mañana/tarde)
+          4. Agrega palabras de frecuencia (siempre, nunca, muchas veces)
+          
+          Ejemplo:
+          - A las siete de la mañana tengo que estudiar matematicas
+          - Siempre tengo que hacer la tarea a las ocho de la noche
+          
+          Revisa tu lista:
+          - [ ] 5-6 horarios con "tener que"
+          - [ ] Expresiones de tiempo
+          - [ ] Palabras de frecuencia
+          - [ ] Oraciones completas
+          
+          Envia para feedback de IA.
+          Reflexion: Que fue facil? Que fue desafiante?
+        auto_gradable: false
+        ai_feedback: true
+        heritage_differentiation: |
+          Heritage speakers write extended descriptions with porque (because) clauses:
+          - "Tengo que estudiar matematicas a las siete de la noche porque tengo un examen manana y la clase es muy dificil"
+          - Include multiple time expressions and frequency adverbs
+          - Connect obligations to reasons and preferences
+          - Use complex sentences with pero (but), porque (because), cuando (when)
+          - Minimum 8-10 time slots with detailed explanations
+
+    output_activity:
+      name: "Presentacion: Mi horario ideal"
+      type: "output"
+      duration_min: 15
+      description: "Groups create and present ideal school schedule using tener, tener que, -ar verbs, and time expressions. Make it Stick: Elaboration (explain choices), Generation (create original), Reflection (what helped learning)."
+      materials:
+        - "Poster paper or digital presentation tool"
+        - "Markers/colored pencils or presentation software"
+        - "Presentation rubric"
+        - "Target structure checklist"
+      teacher_instructions: |
+        MAKE IT STICK: Elaboration, Generation, Reflection
+        
+        Scaffolding: Model → Guided Practice → Independent Creation
+        
+        I Do (Model - 2 min):
+        - Show example schedule with think-aloud: "I put math at 8:00 because I'm alert in the morning. I have to study because math is difficult."
+        - Highlight use of tener, tener que, -ar verbs, time expressions
+        
+        We Do (Guided - 3 min):
+        - Class creates one schedule item together
+        - "What class? What time? Why? What do you have to do?"
+        
+        You Do Together (Collaborative - 8 min):
+        - Groups of 3-4 create ideal schedule
+        - Must include: tener (3x), tener que (3x), -ar verbs (3x), time expressions (all)
+        - Each group member presents one part
+        
+        You Do Alone (Reflection - 2 min):
+        - Individual reflection: "What was challenging? What helped you remember the structures?"
+        
+        Elaboration Prompts:
+        - "Why did you choose this class at this time?"
+        - "Explain your schedule to someone who doesn't speak Spanish"
+        - "How does this connect to your real school experience?"
+        
+        Presentation Structure (2 min per group):
+        1. Show schedule
+        2. Describe using target structures
+        3. Explain one choice (elaboration)
+        4. Answer one question from audience
+      student_instructions: |
+        Con tu grupo, crea un horario escolar ideal.
+        
+        Tu horario debe incluir:
+        - 6-8 clases con horarios
+        - Usar "tener" 3 veces (ej: Tengo la clase de...)
+        - Usar "tener que" 3 veces (ej: Tengo que estudiar...)
+        - Usar verbos -ar 3 veces (ej: estudio, hablo, escucho)
+        - Expresiones de tiempo (a las..., de la mañana/tarde)
+        
+        Presenta tu horario:
+        1. Muestra el horario
+        2. Describe usando las estructuras objetivo
+        3. Explica POR QUE elegiste una clase/horario (elaboration)
+        4. Responde una pregunta del publico
+        
+        Reflexion individual: Que fue desafiante? Que te ayudo a recordar?
+      auto_gradable: false
+      ai_feedback: false
+      heritage_differentiation: "Heritage speakers serve as language coaches in groups, helping with natural expression. Their presentations should include: cultural comparisons ('En Mexico, los estudiantes...'), extended porque clauses, and idiomatic expressions. They also facilitate group discussion in Spanish."
+
+    closure:
+      name: "Salida: Reflexion y recuperacion"
+      type: "closure"
+      duration_min: 5
+      description: "Exit ticket combining retrieval practice and reflection. Make it Stick: Retrieval Practice (list without notes) and Reflection (metacognition on learning strategies)."
+      materials:
+        - "Exit ticket form (Google Form or paper)"
+        - "Timer"
+      teacher_instructions: |
+        MAKE IT STICK: Retrieval Practice + Reflection
+        
+        Exit Ticket Questions (scaffolded):
+        
+        1. Retrieval Practice (without notes):
+           "List 3 things you learned today without looking at your notes"
+           (desirable difficulty - recall from memory)
+        
+        2. Application:
+           "Write one sentence using 'tener que' about your homework tonight"
+        
+        3. Reflection (Metacognition):
+           "What strategy helped you learn most today?"
+           - Kahoot retrieval?
+           - Pattern discovery?
+           - Quizlet practice?
+           - Kagan structures?
+           - Creating your schedule?
+        
+        4. Metacognitive:
+           "What do you still need to practice?"
+           "What will you do to remember this?"
+        
+        Collect and review for next class planning.
+        Use responses to inform spacing of review in future lessons.
+      student_instructions: |
+        Completa el ticket de salida (SIN apuntes - retrieval practice):
+        
+        1. Lista 3 cosas que aprendiste hoy (sin mirar tus apuntes)
+        2. Escribe una oracion usando "tener que" sobre tu tarea esta noche
+        3. Reflexion: Que estrategia te ayudo mas a aprender hoy?
+        4. Que necesitas practicar mas? Que haras para recordar?
+      auto_gradable: true
+      ai_feedback: false
+      heritage_differentiation: "Heritage speakers respond in complete paragraphs (5-7 sentences) with extended reflection. They should analyze which strategies work best for them and create a study plan. Include connections to previous learning and predictions about what will be challenging."
+

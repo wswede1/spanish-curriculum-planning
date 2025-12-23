@@ -1,0 +1,188 @@
+# Avancemos 1 - Unidad 2, Leccion 2 - INTERACTIVE VERSION
+# Theme: School experience and daily routines
+# Grammar: estar (location/feelings), ir + a + place
+# This is an enhanced version with embedded questions
+
+unit:
+  title: "Unidad 2: En la escuela"
+  level: 1
+  unit_number: "2.2"
+  duration_weeks: 2
+  thematic_question: "Como es la experiencia escolar en diferentes culturas?"
+
+lessons:
+  - number: "2.2.1"
+    title: "Mi dia en la escuela"
+    essential_question: "Como es MI experiencia en la escuela?"
+    target_grammar:
+      - "estar + location (Estoy en la biblioteca)"
+      - "estar + feelings (Estoy contento/a)"
+      - "ir + a + place (Voy a la cafeteria)"
+    vocabulary:
+      - la escuela
+      - la clase
+      - la biblioteca
+      - la cafeteria
+      - el gimnasio
+      - el pasillo
+      - la oficina
+      - el bano
+      - contento/a
+      - triste
+      - cansado/a
+      - nervioso/a
+      - emocionado/a
+      - aburrido/a
+    cultural_connection: "Compare daily school schedules and experiences across Spanish-speaking countries (Mexico, Spain, Argentina)"
+
+    objectives:
+      - can_do: "I can describe where I am and how I feel at school"
+        proficiency_level: "Novice Mid"
+        mode: "Interpersonal"
+      - can_do: "I can understand descriptions of school experiences from peers in other countries"
+        proficiency_level: "Novice Mid"
+        mode: "Interpretive"
+
+    warm_up:
+      name: "Entrada: Donde estoy y como me siento"
+      type: "warm-up"
+      duration_min: 5
+      description: "Quick check-in where students share their current location in school and how they feel right now"
+      student_instructions: |
+        Responde a las preguntas sobre donde estas y como te sientes hoy.
+      auto_gradable: true
+      ai_feedback: false
+      heritage_differentiation: "Heritage speakers can add a brief explanation of WHY they feel that way"
+      questions:
+        multiple_choice:
+          - question_id: "warmup_location"
+            question_text: "Donde estas ahora?"
+            options:
+              - label: "A"
+                text: "Estoy en la clase"
+              - label: "B"
+                text: "Estoy en la cafeteria"
+              - label: "C"
+                text: "Estoy en el gimnasio"
+              - label: "D"
+                text: "Estoy en la biblioteca"
+            correct_answer: "A"
+            explanation: "¡Correcto! Estas en la clase aprendiendo español."
+            points: 1
+
+          - question_id: "warmup_feeling"
+            question_text: "Como te sientes hoy?"
+            options:
+              - label: "A"
+                text: "Me siento contento/a"
+              - label: "B"
+                text: "Me siento cansado/a"
+              - label: "C"
+                text: "Me siento nervioso/a"
+              - label: "D"
+                text: "Me siento emocionado/a"
+            correct_answer: "ANY"  # All answers accepted for self-expression
+            explanation: "¡Gracias por compartir como te sientes!"
+            points: 1
+
+    stations:
+      - name: "Estacion 1: Encuesta de preferencias"
+        duration_min: 7
+        description: "Students complete a survey about their class preferences using target structures"
+        materials:
+          - "This interactive form"
+        auto_gradable: true
+        ai_feedback: false
+        heritage_differentiation: "Heritage speakers complete extended response explaining reasons for preferences"
+        questions:
+          multiple_choice:
+            - question_id: "station1_favorite_place"
+              question_text: "¿Cual es tu lugar favorito en la escuela?"
+              options:
+                - label: "A"
+                  text: "La biblioteca - me gusta leer"
+                - label: "B"
+                  text: "La cafeteria - me gusta comer con amigos"
+                - label: "C"
+                  text: "El gimnasio - me gusta hacer ejercicio"
+                - label: "D"
+                  text: "La clase de arte - me gusta crear"
+              correct_answer: "ANY"
+              explanation: "Gracias por compartir tu preferencia!"
+              points: 1
+
+            - question_id: "station1_when_happy"
+              question_text: "¿Cuando estas contento/a en la escuela?"
+              options:
+                - label: "A"
+                  text: "Cuando estoy con mis amigos"
+                - label: "B"
+                  text: "Cuando aprendo algo nuevo"
+                - label: "C"
+                  text: "Cuando termino mis tareas"
+                - label: "D"
+                  text: "Cuando participo en deportes"
+              correct_answer: "ANY"
+              explanation: "¡Excelente! Es importante reconocer que te hace feliz."
+              points: 1
+
+      - name: "Estacion 3: Diario de emociones"
+        duration_min: 7
+        description: "Students write a brief feelings journal entry about their school day"
+        materials:
+          - "This interactive form"
+        auto_gradable: false
+        ai_feedback: true
+        heritage_differentiation: "Heritage speakers write extended entry connecting emotions to specific events/reasons"
+        questions:
+          short_answer:
+            - question_id: "journal_entry"
+              question_text: "Escribe sobre tu dia escolar. Usa 'estoy en...' y 'me siento...' para describir tu experiencia."
+              rubric: |
+                Evalúa esta respuesta basándote en:
+                1. Uso de las estructuras objetivo (estar + lugar, estar + emoción)
+                2. Expresión personal auténtica sobre SU experiencia
+                3. Claridad en la comunicación
+                4. Conexión con la pregunta esencial sobre identidad
+                No te enfoques solo en gramática perfecta - valora la comunicación significativa.
+              sample_response: "Hoy estoy en la clase de español. Me siento un poco nervioso porque tenemos un examen, pero también estoy emocionado porque me gusta practicar español. Después voy a la cafeteria con mis amigos y ahí me siento más contento."
+              min_words: 20
+              max_words: 100
+              target_structures:
+                - "estar + location"
+                - "estar + feeling"
+                - "ir + a + place"
+              heritage_speaker_rubric: |
+                Para hablantes de herencia:
+                1. Valora su fluidez natural y conocimiento cultural
+                2. Enfócate en registro académico y estructuras formales
+                3. Sugiere refinamientos sin corregir variaciones dialectales válidas
+                4. Celebra su capacidad de expresar emociones complejas
+
+    closure:
+      name: "Salida: Reflexion del dia"
+      type: "closure"
+      duration_min: 5
+      description: "Exit ticket where students reflect on their learning and share one thing about their own school experience"
+      student_instructions: |
+        Completa tu reflexión sobre lo que aprendiste hoy.
+      auto_gradable: false
+      ai_feedback: true
+      heritage_differentiation: "Heritage speakers respond in complete paragraphs with additional detail"
+      questions:
+        short_answer:
+          - question_id: "closure_reflection"
+            question_text: "¿Que aprendiste hoy sobre describir tu experiencia escolar en español? ¿Como se compara tu experiencia con las de los estudiantes en otros paises?"
+            rubric: |
+              Evalúa:
+              1. Reflexión sobre su propio aprendizaje
+              2. Conexión con la pregunta esencial sobre identidad y experiencia
+              3. Comparación cultural (si mencionada)
+              4. Uso de español para expresar ideas complejas
+              Sé específico con ejemplos de SU texto. Sé alentador y enfócate en lo que hicieron bien.
+            sample_response: "Hoy aprendí a describir donde estoy y como me siento en español. Es interesante porque en otros países, los estudiantes tienen horarios diferentes. Yo me siento afortunado porque mi escuela tiene muchos recursos."
+            min_words: 15
+            max_words: 80
+            target_structures:
+              - "estar expressions"
+              - "reflection language"

@@ -1,0 +1,169 @@
+# Avancemos 1 - Unidad 2, Leccion 2
+# Theme: School experience and daily routines
+# Grammar: estar (location/feelings), ir + a + place
+
+unit:
+  title: "Unidad 2: En la escuela"
+  level: 1
+  unit_number: "2.2"
+  duration_weeks: 2
+  thematic_question: "Como es la experiencia escolar en diferentes culturas?"
+
+lessons:
+  - number: "2.2.1"
+    title: "Mi dia en la escuela"
+    essential_question: "Como es MI experiencia en la escuela?"
+    target_grammar:
+      - "estar + location (Estoy en la biblioteca)"
+      - "estar + feelings (Estoy contento/a)"
+      - "ir + a + place (Voy a la cafeteria)"
+    vocabulary:
+      - la escuela
+      - la clase
+      - la biblioteca
+      - la cafeteria
+      - el gimnasio
+      - el pasillo
+      - la oficina
+      - el bano
+      - contento/a
+      - triste
+      - cansado/a
+      - nervioso/a
+      - emocionado/a
+      - aburrido/a
+    cultural_connection: "Compare daily school schedules and experiences across Spanish-speaking countries (Mexico, Spain, Argentina)"
+    
+    objectives:
+      - can_do: "I can describe where I am and how I feel at school"
+        proficiency_level: "Novice Mid"
+        mode: "Interpersonal"
+      - can_do: "I can understand descriptions of school experiences from peers in other countries"
+        proficiency_level: "Novice Mid"
+        mode: "Interpretive"
+      - can_do: "I can share my daily school routine and preferences"
+        proficiency_level: "Novice Mid"
+        mode: "Presentational"
+
+    warm_up:
+      name: "Entrada: Donde estoy y como me siento"
+      type: "warm-up"
+      duration_min: 5
+      description: "Quick check-in where students share their current location in school and how they feel right now"
+      materials:
+        - "Google Form with location/feeling options"
+        - "Projector to display class responses"
+      teacher_instructions: |
+        1. Display the Google Form link as students enter
+        2. Students select: Estoy en... (la clase, el pasillo, etc.)
+        3. Students select: Me siento... (contento, cansado, etc.)
+        4. Show live results and briefly discuss patterns
+        5. Use responses to introduce lesson theme
+      student_instructions: |
+        Abre el formulario y responde:
+        1. Donde estas ahora?
+        2. Como te sientes hoy?
+      auto_gradable: true
+      ai_feedback: false
+      heritage_differentiation: "Heritage speakers can add a brief explanation of WHY they feel that way using complete sentences"
+
+    activities:
+      - name: "Descubrimiento: Perfiles de estudiantes"
+        type: "input"
+        duration_min: 10
+        description: "Students read authentic-style profiles of students from 4 Spanish-speaking countries describing their school day"
+        materials:
+          - "Student profile handout (4 profiles)"
+          - "Graphic organizer for comparison"
+        teacher_instructions: |
+          1. Distribute profiles of Maria (Mexico), Carlos (Spain), Lucia (Argentina), Diego (Colombia)
+          2. Each profile uses target structures naturally (Estoy en..., Voy a..., Me siento...)
+          3. Students read independently first, then in pairs
+          4. Guide pattern discovery: What phrases do you notice repeating?
+          5. Create anchor chart with discovered patterns
+        student_instructions: |
+          Lee los perfiles de los cuatro estudiantes.
+          1. Subraya las frases que se repiten
+          2. Con tu companero, identifica los patrones
+          3. Comparte: Que es similar o diferente de TU experiencia?
+        auto_gradable: false
+        ai_feedback: false
+        heritage_differentiation: "Heritage speakers analyze differences in vocabulary across countries (e.g., colegio vs escuela) and share regional variations they know"
+
+    stations:
+      - name: "Estacion 1: Encuesta de preferencias"
+        duration_min: 7
+        description: "Students complete a survey about their class preferences using target structures"
+        materials:
+          - "Digital survey form"
+          - "Chromebook/tablet"
+        auto_gradable: true
+        ai_feedback: false
+        heritage_differentiation: "Heritage speakers complete extended response explaining reasons for preferences"
+
+      - name: "Estacion 2: Mapa de mi dia"
+        duration_min: 7
+        description: "Students map their school day route, labeling locations with 'Voy a...' statements"
+        materials:
+          - "School map template"
+          - "Colored pencils"
+          - "Checklist rubric"
+        auto_gradable: true
+        ai_feedback: false
+        heritage_differentiation: "Heritage speakers add time expressions and describe what they do at each location"
+
+      - name: "Estacion 3: Diario de emociones"
+        duration_min: 7
+        description: "Students write a brief feelings journal entry about their school day"
+        materials:
+          - "Journal template"
+          - "Emotion vocabulary reference"
+        auto_gradable: false
+        ai_feedback: true
+        heritage_differentiation: "Heritage speakers write extended entry connecting emotions to specific events/reasons"
+
+    output_activity:
+      name: "Creacion: Comic colaborativo"
+      type: "output"
+      duration_min: 10
+      description: "In groups of 3, students create a 4-panel comic strip showing a school day"
+      materials:
+        - "Comic strip template"
+        - "Markers/colored pencils"
+        - "Target structure reference sheet"
+      teacher_instructions: |
+        1. Form groups of 3 (mix proficiency levels)
+        2. Each group creates 4-panel comic: morning, classes, lunch, end of day
+        3. Each panel must include location (Estoy en...) and feeling (Me siento...)
+        4. Groups will share with another group for peer feedback
+        5. Collect for teacher review
+      student_instructions: |
+        Con tu grupo, crea un comic de 4 paneles sobre un dia escolar.
+        Cada panel necesita:
+        - Donde esta el personaje (Estoy en...)
+        - Como se siente (Me siento...)
+        - Adonde va despues (Voy a...)
+      auto_gradable: false
+      ai_feedback: false
+      heritage_differentiation: "Heritage speakers serve as language coaches in groups, helping with natural expression; their comics should include dialogue between characters"
+
+    closure:
+      name: "Salida: Reflexion del dia"
+      type: "closure"
+      duration_min: 5
+      description: "Exit ticket where students reflect on their learning and share one thing about their own school experience"
+      materials:
+        - "Exit ticket form"
+      teacher_instructions: |
+        1. Display exit ticket (Google Form or paper)
+        2. Students complete independently
+        3. Use responses to inform next day's instruction
+      student_instructions: |
+        Completa el ticket de salida:
+        1. Hoy aprendi...
+        2. Mi lugar favorito en la escuela es... porque...
+        3. Cuando estoy en [lugar], me siento...
+      auto_gradable: true
+      ai_feedback: false
+      heritage_differentiation: "Heritage speakers respond in complete paragraphs with additional detail"
+

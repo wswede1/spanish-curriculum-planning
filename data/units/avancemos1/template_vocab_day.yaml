@@ -1,0 +1,220 @@
+# TEMPLATE: Vocabulary Introduction Day
+# Pattern: Repasito (Quizlet) → Hot Seat → Independent Practice → Kahoot
+# Use this template for introducing new vocabulary sets
+
+unit:
+  title: "Unidad 2: En la escuela"
+  level: 1
+  unit_number: "2.2"
+  duration_weeks: 1
+  thematic_question: "¿Cómo construimos vocabulario en contexto?"
+
+lessons:
+  - number: "2.2.vocab"
+    title: "Día de Vocabulario: [TOPIC NAME HERE]"
+    essential_question: "¿Cómo uso vocabulario nuevo para expresarme?"
+    target_grammar: []  # Minimal grammar focus on vocab days
+    vocabulary:
+      - "[Add vocabulary items here]"
+      - "[Example: la escuela]"
+      - "[Example: la biblioteca]"
+      - "[Example: el gimnasio]"
+    cultural_connection: "[Connect vocabulary to cultural context]"
+
+    objectives:
+      - can_do: "I can recognize and use new vocabulary in context"
+        proficiency_level: "Novice Mid"
+        mode: "Interpretive"
+      - can_do: "I can respond to questions using new vocabulary"
+        proficiency_level: "Novice Mid"
+        mode: "Interpersonal"
+
+    stations:
+      - name: "🔄 Repasito: Quizlet Review"
+        type: "warm-up"
+        duration_min: 15
+        description: |
+          ## 🔄 Repasito con Quizlet
+
+          **Objetivo:** Familiarízate con el vocabulario nuevo antes de practicar
+
+          ### Instrucciones:
+          1. Ve a Quizlet: [INSERT QUIZLET LINK HERE]
+          2. Completa estas actividades en orden:
+             - **Flashcards** (5 min): Learn mode
+             - **Match** (5 min): Speed challenge
+             - **Test** (5 min): Take practice test
+
+          ### Timer: 15:00 minutos
+
+          **Meta:** Exposure al vocabulario antes de producción activa
+
+        questions:
+          multiple_choice:
+            - question_id: "vocab_warmup_1"
+              question_text: "Después de revisar las flashcards, ¿cómo te sientes sobre el vocabulario nuevo?"
+              options:
+                - label: "A"
+                  text: "Muy confiado/a - lo reconozco todo"
+                  is_correct: true
+                - label: "B"
+                  text: "Algo confiado/a - reconozco la mayoría"
+                  is_correct: true
+                - label: "C"
+                  text: "Necesito más práctica"
+                  is_correct: true
+                - label: "D"
+                  text: "Es muy difícil todavía"
+                  is_correct: true
+              correct_answer: "Todas son correctas"
+              explanation: "Esta es una reflexión personal - no hay respuesta incorrecta. ¡Honestidad es importante!"
+
+      - name: "🎯 Hot Seat Game"
+        type: "practice"
+        duration_min: 15
+        description: |
+          ## 🎯 Hot Seat: Vocabulary Challenge
+
+          **Format:** Team game where one student sits facing away from the board
+
+          ### Cómo jugar:
+          1. Un estudiante se sienta en el "hot seat" (de espaldas a la pantalla)
+          2. La clase ve una palabra de vocabulario en la pantalla
+          3. Compañeros de equipo dan pistas EN ESPAÑOL (no la palabra directa)
+          4. Estudiante en el hot seat adivina la palabra
+          5. Equipos ganan puntos por respuestas correctas
+
+          ### Reglas:
+          - ✅ PERMITIDO: Describir, dar ejemplos, hacer gestos
+          - ❌ NO PERMITIDO: Traducir al inglés, decir la palabra exacta, usar cognados obvios
+
+          ### Estrategias de pistas:
+          - "Es un lugar donde..."
+          - "Lo usas cuando..."
+          - "Es similar a..."
+          - "Está en la escuela y..."
+
+        questions:
+          short_answer:
+            - question_id: "hot_seat_reflection"
+              question_text: "¿Qué estrategia fue más efectiva para dar pistas? ¿Por qué? (3-4 oraciones)"
+              rubric: "Reflection on communication strategies, specific examples"
+              sample_response: "La estrategia más efectiva fue describir el lugar o acción. Por ejemplo, para 'biblioteca' dijimos 'es un lugar donde estudias y lees libros'. Esto funcionó mejor que solo dar sinónimos. Me di cuenta de que necesito practicar más descripciones."
+              min_words: 15
+              max_words: 60
+              target_structures: ["reflection", "vocabulary strategies"]
+
+      - name: "📝 Independent Practice: Fill-in-the-Blank"
+        type: "practice"
+        duration_min: 20
+        description: |
+          ## 📝 Práctica Independiente
+
+          **Objetivo:** Usar el vocabulario en contexto escrito
+
+          ### Actividad 1: Completa las frases
+
+          Usa el banco de palabras para completar cada frase:
+
+          **Banco de palabras:** [la biblioteca, el gimnasio, la cafetería, el laboratorio, la oficina, la clase]
+
+          1. Voy a __________ para comer el almuerzo con mis amigos.
+          2. Estudio y leo libros en __________.
+          3. Practico deportes y hago ejercicio en __________.
+          4. Hago experimentos de química en __________.
+          5. Hablo con el director en __________.
+          6. Aprendo matemáticas en __________ de álgebra.
+
+          ### Actividad 2: Contexto Personal
+
+          Escribe 3 oraciones sobre TU escuela usando el vocabulario nuevo:
+          - ¿Dónde pasas más tiempo?
+          - ¿Cuál es tu lugar favorito? ¿Por qué?
+          - ¿Adónde vas después de las clases?
+
+        questions:
+          short_answer:
+            - question_id: "fill_blank_1"
+              question_text: "Completa: Voy a __________ para comer el almuerzo con mis amigos."
+              rubric: "Correct vocabulary word from word bank"
+              sample_response: "la cafetería"
+              min_words: 1
+              max_words: 5
+              target_structures: ["vocabulary"]
+
+            - question_id: "fill_blank_2"
+              question_text: "Completa: Estudio y leo libros en __________."
+              rubric: "Correct vocabulary word from word bank"
+              sample_response: "la biblioteca"
+              min_words: 1
+              max_words: 5
+              target_structures: ["vocabulary"]
+
+            - question_id: "personal_context"
+              question_text: "Escribe 3 oraciones sobre TU escuela usando el vocabulario nuevo."
+              rubric: "Uses at least 3 vocabulary words correctly, personal details, complete sentences"
+              sample_response: "Mi lugar favorito en la escuela es la biblioteca porque es tranquila. Después de las clases voy al gimnasio para practicar baloncesto. También paso mucho tiempo en el laboratorio de ciencias."
+              min_words: 20
+              max_words: 80
+              target_structures: ["vocabulary", "personal context"]
+
+      - name: "🎮 Kahoot Review"
+        type: "closure"
+        duration_min: 10
+        description: |
+          ## 🎮 Kahoot Final Review
+
+          **Objetivo:** Verificar comprensión del vocabulario en un formato divertido y competitivo
+
+          ### Instrucciones:
+          1. Ve a kahoot.it en tu dispositivo
+          2. Ingresa el código del juego: [INSERT CODE HERE]
+          3. Responde las preguntas sobre el vocabulario de hoy
+
+          ### Tipos de preguntas:
+          - Identificar definiciones
+          - Completar frases
+          - Asociar imágenes con palabras
+          - Elegir el vocabulario correcto en contexto
+
+          ### Estrategia:
+          - Lee toda la pregunta primero
+          - Elimina opciones que obviamente no son correctas
+          - Confía en tu primera intuición
+          - ¡No te preocupes por la velocidad al principio - la precisión es más importante!
+
+          **Celebra tus aciertos y aprende de los errores. ¡El vocabulario se desarrolla con el tiempo!**
+
+        questions:
+          multiple_choice:
+            - question_id: "kahoot_self_assess"
+              question_text: "Después del Kahoot, ¿qué porcentaje del vocabulario puedes usar con confianza?"
+              options:
+                - label: "A"
+                  text: "90-100% - ¡Lo domino!"
+                  is_correct: true
+                - label: "B"
+                  text: "70-89% - La mayoría está claro"
+                  is_correct: true
+                - label: "C"
+                  text: "50-69% - Voy progresando"
+                  is_correct: true
+                - label: "D"
+                  text: "0-49% - Necesito más exposición"
+                  is_correct: true
+              correct_answer: "Todas son correctas"
+              explanation: "Auto-evaluación honesta te ayuda a saber qué repasar. ¡Todos aprendemos a ritmos diferentes!"
+
+          short_answer:
+            - question_id: "next_steps"
+              question_text: "¿Qué palabras necesitas practicar más? ¿Cuál es tu plan? (2-3 oraciones)"
+              rubric: "Identifies specific vocabulary, actionable plan"
+              sample_response: "Necesito practicar más 'el laboratorio' y 'la oficina' porque las confundo. Voy a hacer flashcards extras para estas palabras y usarlas en oraciones esta noche."
+              min_words: 10
+              max_words: 50
+              target_structures: ["reflection", "planning"]
+
+    differentiation:
+      heritage_speakers: "Focus on expanding academic vocabulary and written register. Create sentences comparing school vocabulary in heritage country vs. US."
+      struggling_learners: "Provide visual vocabulary cards, allow use of word bank for all activities, extra time on Quizlet"
+      advanced_learners: "Create original Kahoot with new questions, write a paragraph using all vocabulary words in a story"

@@ -1,0 +1,331 @@
+# Avancemos 1 - Unidad 2, Leccion 2 - ENHANCED VERSION
+# With explicit grammar instruction and embedded practice
+# Compatible with lesson builder format
+
+unit:
+  title: "Unidad 2: En la escuela"
+  level: 1
+  unit_number: "2.2"
+  duration_weeks: 2
+  thematic_question: "¿Cómo es la experiencia escolar en diferentes culturas?"
+
+lessons:
+  - number: "2.2.1"
+    title: "¿Dónde estás? ¿Adónde vas?"
+    essential_question: "¿Cómo refleja mi rutina diaria mi identidad como estudiante?"
+    target_grammar:
+      - "estar + location (Estoy en la biblioteca)"
+      - "estar + feelings (Estoy contento/a)"
+      - "ir + a + place (Voy a la cafetería)"
+      - "ir + a + infinitive (Voy a estudiar)"
+    vocabulary:
+      - la escuela
+      - la clase
+      - la biblioteca
+      - la cafetería
+      - el gimnasio
+      - el laboratorio
+      - la oficina
+      - contento/a
+      - cansado/a
+      - emocionado/a
+      - nervioso/a
+    cultural_connection: "Compare daily school schedules across Spanish-speaking countries and reflect on how routine shapes student identity"
+
+    objectives:
+      - can_do: "I can describe where I am and how I feel using estar"
+        proficiency_level: "Novice Mid"
+        mode: "Interpersonal"
+      - can_do: "I can express where I'm going and what I'm going to do using ir"
+        proficiency_level: "Novice Mid"
+        mode: "Presentational"
+
+    warm_up:
+      name: "Bell Ringer: ¿Dónde estás ahora?"
+      type: "warm-up"
+      duration_min: 5
+      description: |
+        Quick check-in: Answer these questions about RIGHT NOW:
+        1. ¿Dónde estás? (Where are you?)
+        2. ¿Cómo estás? (How are you feeling?)
+        3. ¿Qué vas a hacer después de clase? (What will you do after class?)
+
+        Write 2-3 sentences in your journal.
+
+      questions:
+        multiple_choice:
+          - question_id: "warmup_location"
+            question_text: "¿Dónde estás ahora?"
+            options:
+              - label: "A"
+                text: "Estoy en la clase de español"
+                is_correct: true
+              - label: "B"
+                text: "Voy a la biblioteca"
+                is_correct: false
+              - label: "C"
+                text: "Estás en la cafetería"
+                is_correct: false
+              - label: "D"
+                text: "Está en el gimnasio"
+                is_correct: false
+            correct_answer: "A"
+            explanation: "¡Correcto! Usamos 'estoy' (not 'voy' or other forms) para decir dónde estamos AHORA."
+
+    activities:
+      main_instruction:
+        - name: "Grammar Focus 1: ESTAR for Location"
+          type: "direct-instruction"
+          duration_min: 15
+          content: |
+            ## 📚 Cómo expresar DÓNDE ESTÁS
+
+            The verb **ESTAR** is used to tell where someone or something IS LOCATED right now.
+
+            ### Conjugation Chart: ESTAR (Present Tense)
+
+            | Pronoun | Form | Example | English |
+            |---------|------|---------|---------|
+            | yo | **estoy** | Yo estoy en la biblioteca | I am in the library |
+            | tú | **estás** | ¿Dónde estás tú? | Where are you? |
+            | él/ella/usted | **está** | Mi amigo está en el gimnasio | My friend is in the gym |
+            | nosotros/as | **estamos** | Estamos en la cafetería | We are in the cafeteria |
+            | ellos/ellas/ustedes | **están** | Los estudiantes están en clase | The students are in class |
+
+            ### When to use ESTAR:
+            - 📍 Locations (Estoy en la clase)
+            - 😊 Feelings/emotions (Estoy contento)
+            - ⏰ Temporary conditions (La puerta está abierta)
+
+          questions:
+            short_answer:
+              - question_id: "estar_practice_1"
+                question_text: "Complete la frase: Yo __________ en la clase de matemáticas ahora."
+                rubric: "Correct conjugation of ESTAR for 'yo' form"
+                sample_response: "estoy"
+                min_words: 1
+                max_words: 1
+                target_structures: ["estar"]
+
+              - question_id: "estar_practice_2"
+                question_text: "Completa: Mis amigos __________ en la biblioteca después de la escuela."
+                rubric: "Correct conjugation of ESTAR for 'ellos' form"
+                sample_response: "están"
+                min_words: 1
+                max_words: 1
+                target_structures: ["estar"]
+
+        - name: "Grammar Focus 2: IR for Movement and Plans"
+          type: "direct-instruction"
+          duration_min: 15
+          content: |
+            ## 🚶 Cómo expresar ADÓNDE VAS y QUÉ VAS A HACER
+
+            The verb **IR** means "to go" and has two important uses:
+
+            ### Use 1: Going to a place
+            **IR + A + PLACE**
+            - Voy **a la biblioteca** (I'm going to the library)
+            - Vas **al gimnasio** (You're going to the gym)
+
+            ### Use 2: Going to do something (future plans)
+            **IR + A + INFINITIVE VERB**
+            - Voy **a estudiar** (I'm going to study)
+            - Vamos **a comer** (We're going to eat)
+
+            ### Conjugation Chart: IR (Present Tense)
+
+            | Pronoun | Form | Example (place) | Example (action) |
+            |---------|------|-----------------|------------------|
+            | yo | **voy** | Voy a la cafetería | Voy a comer |
+            | tú | **vas** | ¿Adónde vas? | ¿Qué vas a hacer? |
+            | él/ella/usted | **va** | Ella va al gimnasio | Va a practicar |
+            | nosotros/as | **vamos** | Vamos a la biblioteca | Vamos a estudiar |
+            | ellos/ellas/ustedes | **van** | Van a la clase | Van a aprender |
+
+            ### Key Phrases:
+            - **después de clase** = after class
+            - **más tarde** = later
+            - **esta tarde** = this afternoon
+
+          questions:
+            multiple_choice:
+              - question_id: "ir_place_1"
+                question_text: "¿Cómo se dice 'I'm going to the library'?"
+                options:
+                  - label: "A"
+                    text: "Estoy a la biblioteca"
+                    is_correct: false
+                  - label: "B"
+                    text: "Voy a la biblioteca"
+                    is_correct: true
+                  - label: "C"
+                    text: "Soy a la biblioteca"
+                    is_correct: false
+                correct_answer: "B"
+                explanation: "Usamos IR (voy) para movimiento, no ESTAR o SER."
+
+              - question_id: "ir_action_1"
+                question_text: "¿Cómo se dice 'We are going to study'?"
+                options:
+                  - label: "A"
+                    text: "Estamos estudiar"
+                    is_correct: false
+                  - label: "B"
+                    text: "Vamos estudiar"
+                    is_correct: false
+                  - label: "C"
+                    text: "Vamos a estudiar"
+                    is_correct: true
+                correct_answer: "C"
+                explanation: "Necesitamos IR + A + infinitivo para planes futuros."
+
+      practice:
+        - name: "Embedded Reading: Un día en la vida de Sofía"
+          type: "reading"
+          duration_min: 15
+          content: |
+            ## 📖 Reading: Sofía's School Day
+
+            Read about Sofia's typical day. Pay attention to how she uses ESTAR and IR.
+
+            ---
+
+            Me llamo Sofía y soy estudiante de segundo año.
+
+            Ahora **estoy** en mi clase favorita - matemáticas. **Está** en el segundo piso del edificio principal. La profesora **está** explicando álgebra y yo **estoy** tomando apuntes.
+
+            Después de esta clase, **voy a ir** a la biblioteca para estudiar. La biblioteca **está** en el centro del campus. Allí **voy a repasar** mis apuntes y **voy a hacer** la tarea de química. Mis amigos siempre me preguntan: "¿Por qué no **vas** a comer con nosotros a la cafetería?" Pero yo sé que si **voy** ahora, no **voy a tener** tiempo después.
+
+            A las 3:30, **voy a cambiar** de modo - de estudiante académica a atleta. **Voy a ir** al gimnasio donde mi equipo de voleibol **va a practicar** para el partido del viernes. En la cancha, **estoy** en mi elemento.
+
+            Mi horario diario no solo dice dónde **voy** físicamente - dice quién **voy a ser**.
+
+          questions:
+            multiple_choice:
+              - question_id: "reading_q1"
+                question_text: "¿Dónde está Sofía ahora?"
+                options:
+                  - label: "A"
+                    text: "En la biblioteca"
+                    is_correct: false
+                  - label: "B"
+                    text: "En la clase de matemáticas"
+                    is_correct: true
+                  - label: "C"
+                    text: "En el gimnasio"
+                    is_correct: false
+                correct_answer: "B"
+                explanation: "El texto dice 'Ahora estoy en mi clase favorita - matemáticas.'"
+
+              - question_id: "reading_q2"
+                question_text: "¿Adónde va Sofía después de clase?"
+                options:
+                  - label: "A"
+                    text: "A la cafetería"
+                    is_correct: false
+                  - label: "B"
+                    text: "Al gimnasio"
+                    is_correct: false
+                  - label: "C"
+                    text: "A la biblioteca"
+                    is_correct: true
+                correct_answer: "C"
+                explanation: "'Después de esta clase, voy a ir a la biblioteca para estudiar.'"
+
+            short_answer:
+              - question_id: "reading_reflection"
+                question_text: "¿Cómo refleja el horario de Sofía su identidad? (Answer in Spanish, 3-4 sentences)"
+                rubric: "Evaluate use of ESTAR and IR, personal reflection, connection to text"
+                sample_response: "El horario de Sofía muestra que ella es una estudiante dedicada. Está en las clases y va a la biblioteca para estudiar. También practica deportes porque va al gimnasio. Su rutina refleja que es académica y atlética."
+                min_words: 15
+                max_words: 60
+                target_structures: ["estar", "ir", "reflection"]
+
+      application:
+        - name: "Encuesta de Clase: Our Daily Routines"
+          type: "interpersonal"
+          duration_min: 20
+          content: |
+            ## 📊 Class Survey Activity
+
+            **Your mission:** Interview 3 classmates to find out:
+            1. Where they go after this class (¿Adónde vas después de esta clase?)
+            2. What they're going to do after school today (¿Qué vas a hacer después de la escuela?)
+
+            ### Interview Questions:
+            1. **¿Adónde vas después de esta clase?**
+               - Example answer: "Voy a la clase de matemáticas" or "Voy a la cafetería"
+
+            2. **¿Qué vas a hacer después de la escuela hoy?**
+               - Example answer: "Voy a estudiar en casa" or "Voy a practicar deportes"
+
+            ### Record Your Data:
+            Create a chart with 3 rows (one per classmate) and include:
+            - Nombre del compañero
+            - ¿Adónde va después?
+            - ¿Qué va a hacer?
+
+            ### Class Synthesis:
+            After collecting data, we'll discuss: **What does our class data tell us about who we are as a group?**
+
+          questions:
+            short_answer:
+              - question_id: "survey_data"
+                question_text: "Write a summary of your survey data. What did you learn about your classmates? (4-5 sentences in Spanish)"
+                rubric: "Uses IR correctly, summarizes data, makes connections"
+                sample_response: "Entrevisté a tres compañeros. Ana va a la clase de inglés después. Carlos va al gimnasio. María va a la biblioteca. Después de la escuela, todos van a estudiar o practicar deportes. Nuestra clase es muy trabajadora."
+                min_words: 20
+                max_words: 80
+                target_structures: ["ir", "data summary"]
+
+      closure:
+        - name: "Exit Ticket: My Daily Routine"
+          type: "formative-assessment"
+          duration_min: 5
+          content: |
+            ## 🎯 Exit Ticket: Reflect on YOUR routine
+
+            Write a short paragraph (5-6 sentences) answering:
+            **¿Cómo refleja tu rutina diaria tu identidad?**
+
+            **Requirements:**
+            - Use at least 3 forms of ESTAR (to show where you are at different times)
+            - Use at least 2 examples of IR + A + infinitive (to show your plans/goals)
+            - Include vocabulary from today's lesson
+
+            **Example:**
+            Mi rutina refleja quien soy. Por las mañanas, estoy en la clase de matemáticas porque me gustan los números. Después, voy a la biblioteca donde estoy tranquila y puedo concentrarme. Mis amigos están en la cafetería, pero yo prefiero estudiar. Después de la escuela, voy a practicar voleibol porque el deporte es importante para mí. Estoy orgullosa de mi rutina.
+
+          questions:
+            short_answer:
+              - question_id: "exit_ticket"
+                question_text: "¿Cómo refleja tu rutina diaria tu identidad? (5-6 sentences)"
+                rubric: |
+                  **Scoring Guide:**
+                  - ✓+ Exceeds: Uses ESTAR and IR accurately (3+ of each), rich personal detail, strong identity connection
+                  - ✓ Meets: Uses ESTAR and IR with minor errors (2+ of each), adequate detail
+                  - ✓- Approaching: Attempts structures, needs more development
+                sample_response: "Mi rutina refleja mi identidad como estudiante dedicada. Por la mañana, estoy en la clase de ciencias porque quiero ser doctora. Después, voy a la biblioteca para estudiar. Mis amigos están en la cafetería pero yo prefiero concentrarme. Estoy muy enfocada en mis metas. Después de la escuela, voy a trabajar en mi proyecto de ciencias. Mi horario muestra que soy trabajadora y ambiciosa."
+                min_words: 30
+                max_words: 100
+                target_structures: ["estar", "ir a", "identity reflection"]
+                is_heritage_speaker: false
+
+    differentiation:
+      heritage_speakers: "Focus on academic register: Write about a family member's routine in your heritage country. Compare/contrast with US school routines using formal language."
+      struggling_learners: "Provide sentence frames: 'Estoy en _____', 'Voy a _____ después de clase', 'Voy a _____ (infinitive)'"
+      advanced_learners: "Extension: Research a school in a Spanish-speaking country. Create a video comparing your day vs. a student there."
+
+    homework:
+      title: "Visual Schedule Project"
+      description: |
+        Create a visual schedule of your typical school day showing 6-8 times.
+        For each time, include:
+        - Where you ARE (using ESTAR)
+        - Where you're GOING or what you're GOING TO DO (using IR)
+        - A visual (drawing, photo, or digital graphic)
+
+        Format options: Digital infographic, poster, comic strip, or photo collage
+
+        Write a 4-5 sentence reflection: How does your schedule reflect your identity?

@@ -1,0 +1,14 @@
+# Anthropic API for Claude AI Feedback (REQUIRED for interactive features)
+ANTHROPIC_API_KEY=your_anthropic_api_key_here
+
+# Schoology API Integration (Optional - for grade sync)
+SCHOOLOGY_CONSUMER_KEY=your_schoology_consumer_key
+SCHOOLOGY_CONSUMER_SECRET=your_schoology_consumer_secret
+SCHOOLOGY_DOMAIN=school.schoology.com
+
+# Database Configuration (Optional - defaults to SQLite)
+DATABASE_URL=sqlite:///./curriculum_tracking.db
+
+# API Server Configuration (Optional)
+API_HOST=0.0.0.0
+API_PORT=8000

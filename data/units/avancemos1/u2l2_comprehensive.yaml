@@ -1,0 +1,635 @@
+# Unit 2, Lesson 2: ¿Qué clases tienes? (Comprehensive Version)
+# Identity-centered curriculum for Spanish 1 with embedded practice and explicit grammar instruction
+
+metadata:
+  unit_number: "2"
+  lesson_number: "2"
+  lesson_code: "2.2"
+  title: "¿Qué clases tienes?"
+  subtitle: "Describing your schedule, location, and plans"
+  essential_question: "How do language and routine shape our daily identity as students?"
+  learning_targets:
+    - "I can describe where I am and where I'm going using estar and ir"
+    - "I can talk about my classes and school locations"
+    - "I can express plans for today and the near future"
+    - "I can understand how my daily routine reflects my identity"
+
+  vocabulary_themes:
+    - school_subjects
+    - school_locations
+    - time_expressions
+
+  grammar_structures:
+    - estar_present_tense
+    - ir_a_infinitive
+    - definite_articles
+
+  standards:
+    - "ACTFL: Interpersonal Communication - Novice Mid"
+    - "ACTFL: Presentational Communication - Novice Mid"
+    - "CA CCSS: SL.9-10.1 - Engage in collaborative discussions"
+
+# =============================================================================
+# LESSON FLOW (Khan Academy Style - Building Blocks)
+# =============================================================================
+
+# Pre-Teaching: Activate Prior Knowledge
+pre_teaching:
+  title: "🎯 Pre-Teaching: What makes YOU unique?"
+  duration: "5 minutes"
+  objective: "Activate prior knowledge and connect to essential question"
+
+  think_pair_share:
+    prompt: |
+      Think about your typical day at school. What makes your schedule uniquely YOURS?
+      - What classes do you take?
+      - Where do you spend your time?
+      - What are your plans after school?
+
+      **En español:** ¿Qué hace tu horario único?
+
+    discussion_questions:
+      - "What does your schedule say about you as a person?"
+      - "How does where you go during the day reflect your interests?"
+      - "If someone followed you for a day, what would they learn about you?"
+
+# Warm-Up: Entry Routine
+warm_up:
+  title: "📍 Bell Ringer: ¿Dónde estás?"
+  duration: "5 minutes"
+  instructions: |
+    **Quick Check-In:** Answer these questions about RIGHT NOW:
+    1. ¿Dónde estás? (Where are you?)
+    2. ¿Cómo estás? (How are you feeling?)
+    3. ¿Qué vas a hacer después de clase? (What are you going to do after class?)
+
+    Write 2-3 sentences in your journal.
+
+  questions:
+    multiple_choice:
+      - question_id: "warmup_location"
+        question_text: "¿Dónde estás ahora?"
+        options:
+          - label: "A"
+            text: "Estoy en la clase de español"
+            is_correct: true
+          - label: "B"
+            text: "Voy a la biblioteca"
+            is_correct: false
+          - label: "C"
+            text: "Estás en la cafetería"
+            is_correct: false
+          - label: "D"
+            text: "Está en el gimnasio"
+            is_correct: false
+        correct_answer: "A"
+        explanation: "¡Correcto! Usamos 'estoy' para decir donde estamos AHORA."
+
+# =============================================================================
+# GRAMMAR NOTES: Explicit Instruction (Like PDF Example)
+# =============================================================================
+
+grammar_instruction:
+  title: "📚 Grammar Focus: Expressing Location and Plans"
+  sections:
+
+    - section_id: "estar_location"
+      title: "Cómo expresar DÓNDE ESTÁS (Using ESTAR for location)"
+      explanation: |
+        The verb **ESTAR** is used to tell where someone or something IS LOCATED right now.
+        It's one of two verbs that mean "to be" in Spanish.
+
+        **When to use ESTAR:**
+        - Talking about locations (Estoy en la clase)
+        - Describing how you feel (Estoy cansado)
+        - Temporary conditions (La puerta está abierta)
+
+      conjugation_chart:
+        title: "ESTAR - Present Tense"
+        forms:
+          - pronoun: "yo"
+            form: "estoy"
+            example: "Yo estoy en la biblioteca"
+            english: "I am in the library"
+
+          - pronoun: "tú"
+            form: "estás"
+            example: "¿Dónde estás tú?"
+            english: "Where are you?"
+
+          - pronoun: "él/ella/usted"
+            form: "está"
+            example: "Mi amigo está en el gimnasio"
+            english: "My friend is in the gym"
+
+          - pronoun: "nosotros/as"
+            form: "estamos"
+            example: "Estamos en la cafetería"
+            english: "We are in the cafeteria"
+
+          - pronoun: "ellos/ellas/ustedes"
+            form: "están"
+            example: "Los estudiantes están en clase"
+            english: "The students are in class"
+
+      fill_in_practice:
+        title: "✏️ Practice: Fill in the blank with the correct form of ESTAR"
+        questions:
+          - question_id: "estar_1"
+            prompt: "Yo __________ en la clase de matemáticas."
+            answer: "estoy"
+            hint: "Think about the 'yo' form"
+
+          - question_id: "estar_2"
+            prompt: "¿Dónde __________ tú ahora?"
+            answer: "estás"
+            hint: "This is asking YOU directly"
+
+          - question_id: "estar_3"
+            prompt: "Mi profesora __________ en la oficina."
+            answer: "está"
+            hint: "She = ella"
+
+          - question_id: "estar_4"
+            prompt: "Nosotros __________ en el laboratorio de ciencias."
+            answer: "estamos"
+            hint: "We = nosotros"
+
+          - question_id: "estar_5"
+            prompt: "Mis amigos __________ en la biblioteca."
+            answer: "están"
+            hint: "They = ellos"
+
+    - section_id: "ir_future_plans"
+      title: "Cómo expresar PLANES FUTUROS (Using IR + A + Infinitive)"
+      explanation: |
+        To talk about what you're GOING TO DO in the near future, use this formula:
+
+        **IR (conjugated) + A + INFINITIVE VERB**
+
+        Examples:
+        - Voy **a estudiar** = I'm going to study
+        - Vas **a comer** = You're going to eat
+        - Vamos **a jugar** = We're going to play
+
+        This is like saying "I'm gonna..." in English!
+
+      conjugation_chart:
+        title: "IR - Present Tense"
+        forms:
+          - pronoun: "yo"
+            form: "voy"
+            example: "Yo voy a la biblioteca"
+            english: "I go / I'm going to the library"
+
+          - pronoun: "tú"
+            form: "vas"
+            example: "¿Adónde vas?"
+            english: "Where are you going?"
+
+          - pronoun: "él/ella/usted"
+            form: "va"
+            example: "Ella va a estudiar"
+            english: "She is going to study"
+
+          - pronoun: "nosotros/as"
+            form: "vamos"
+            example: "Vamos al gimnasio"
+            english: "We're going to the gym"
+
+          - pronoun: "ellos/ellas/ustedes"
+            form: "van"
+            example: "Ellos van a la cafetería"
+            english: "They're going to the cafeteria"
+
+      formula_practice:
+        title: "✏️ Practice: Create sentences with IR + A + infinitive"
+        questions:
+          - question_id: "ir_1"
+            prompt: "Yo __________ (ir) a estudiar en la biblioteca."
+            answer: "voy"
+            full_sentence: "Yo voy a estudiar en la biblioteca"
+
+          - question_id: "ir_2"
+            prompt: "Mis amigos __________ (ir) a practicar fútbol."
+            answer: "van"
+            full_sentence: "Mis amigos van a practicar fútbol"
+
+          - question_id: "ir_3"
+            prompt: "Nosotros __________ (ir) a comer en la cafetería."
+            answer: "vamos"
+            full_sentence: "Nosotros vamos a comer en la cafetería"
+
+      key_phrases:
+        - phrase: "voy a..."
+          meaning: "I'm going to..."
+          example: "Voy a hacer la tarea"
+
+        - phrase: "después de clase"
+          meaning: "after class"
+          example: "Voy a la biblioteca después de clase"
+
+        - phrase: "más tarde"
+          meaning: "later"
+          example: "Voy a estudiar más tarde"
+
+# =============================================================================
+# EMBEDDED READING: Multi-Level Approach (Like PDF Example)
+# =============================================================================
+
+embedded_reading:
+  title: "📖 Reading: Un día en la vida de Sofía"
+  description: "Read about Sofia's typical school day at three different levels"
+
+  level_1_basic:
+    title: "Level 1: Basic (Presente Simple)"
+    text: |
+      Me llamo Sofía. Soy estudiante de español.
+
+      Hoy **estoy** en la clase de matemáticas. Mi clase **está** en el segundo piso.
+      La profesora **está** aquí también.
+
+      Después de clase, **voy** a la biblioteca. Mis amigos **van** a la cafetería.
+
+      **Estoy** contenta porque me gusta mi horario.
+
+    comprehension_questions:
+      - question_id: "reading_1_q1"
+        question: "¿Dónde está Sofía ahora?"
+        options:
+          - "En la clase de matemáticas"
+          - "En la biblioteca"
+          - "En la cafetería"
+        correct: "En la clase de matemáticas"
+
+      - question_id: "reading_1_q2"
+        question: "¿Adónde va Sofía después de clase?"
+        options:
+          - "Al gimnasio"
+          - "A la biblioteca"
+          - "A la cafetería"
+        correct: "A la biblioteca"
+
+  level_2_intermediate:
+    title: "Level 2: Intermediate (Más Detalles)"
+    text: |
+      ¡Hola! Me llamo Sofía y soy estudiante de segundo año en la Escuela Secundaria Central.
+
+      **Mi día típico:**
+
+      Ahora **estoy** en mi clase favorita - matemáticas. **Está** en el segundo piso del edificio principal.
+      La profesora, Sra. García, **está** explicando álgebra. Me gusta mucho porque las matemáticas son importantes para mi futuro.
+
+      Después de esta clase, **voy a ir** a la biblioteca para estudiar. Normalmente **estudio** allí porque **está** tranquila y puedo concentrarme. Mis amigos **van** a comer en la cafetería, pero yo prefiero estudiar primero.
+
+      Más tarde, **voy a practicar** con el equipo de voleibol en el gimnasio. **Estoy** muy emocionada porque tenemos un partido importante este viernes.
+
+      Mi horario **refleja** quién soy yo - una estudiante dedicada y una atleta. **Estoy** orgullosa de mi rutina.
+
+    comprehension_questions:
+      - question_id: "reading_2_q1"
+        question: "¿Por qué le gusta la clase de matemáticas a Sofía?"
+        answer_type: "short_answer"
+        sample_answer: "Le gusta porque las matemáticas son importantes para su futuro"
+
+      - question_id: "reading_2_q2"
+        question: "¿Qué va a hacer Sofía más tarde?"
+        answer_type: "short_answer"
+        sample_answer: "Va a practicar voleibol en el gimnasio"
+
+  level_3_advanced:
+    title: "Level 3: Advanced (Con Reflexión Personal)"
+    text: |
+      **Un día en mi vida: Reflexiones de una estudiante**
+
+      Me llamo Sofía Martínez y **estoy** en mi segundo año de secundaria. Mi identidad como estudiante **está** formada por mis rutinas diarias, mis clases, y los lugares donde paso mi tiempo.
+
+      En este momento, **estoy sentada** en mi clase de matemáticas avanzadas en el segundo piso. No **estoy** aquí por casualidad - **estoy** aquí porque las matemáticas representan mi pasión por resolver problemas y mi sueño de ser ingeniera algún día. La Sra. García **está** en la pizarra, escribiendo ecuaciones complejas, y yo **estoy** tomando apuntes meticulosamente.
+
+      Cuando esta clase termine, **voy a ir** directamente a la biblioteca. **Está** ubicada en el centro del campus, un lugar que se ha convertido en mi segundo hogar. Allí **voy a repasar** mis apuntes y **voy a hacer** la tarea de química. Mis amigos siempre me preguntan: "¿Por qué no **vas** a comer con nosotros a la cafetería?" Pero yo sé que si **voy** ahora, no **voy a tener** tiempo después. Mi rutina **refleja** mis prioridades.
+
+      A las 3:30, **voy a cambiar** de modo - de estudiante académica a atleta. **Voy a ir** al gimnasio donde mi equipo de voleibol **va a practicar** para el partido del viernes. En la cancha, **estoy** en mi elemento. **Estoy** orgullosa de poder equilibrar lo académico y lo atlético.
+
+      ¿Dónde **estoy** realmente? No solo **estoy** en la escuela. **Estoy** construyendo mi futuro, paso a paso, clase por clase, práctica por práctica. Mi horario diario no solo dice dónde **voy** físicamente - dice quién **voy a ser**.
+
+    reflection_questions:
+      - question_id: "reading_3_reflect1"
+        prompt: "¿Cómo refleja el horario de Sofía su identidad?"
+        rubric: "Evaluate depth of analysis and use of evidence from text"
+        target_structures: ["estar", "ir a", "reflexive verbs"]
+
+      - question_id: "reading_3_reflect2"
+        prompt: "¿Cómo es similar o diferente tu rutina diaria a la de Sofía?"
+        rubric: "Evaluate personal connection and comparative language"
+        target_structures: ["estar", "ir a", "comparisons"]
+
+# =============================================================================
+# VIDEO ACTIVITY: Five Senses Viewing (Like PDF Example)
+# =============================================================================
+
+video_activity:
+  title: "🎥 Video: Un día en una escuela española"
+  video_url: "https://example.com/school-day-video"  # Replace with actual video
+  duration: "8 minutes"
+  description: "Watch this video about a typical day at a high school in Madrid"
+
+  five_senses_viewing_guide:
+    instructions: |
+      As you watch, use your FIVE SENSES to observe details:
+
+      👁️ **VEO** (I see): What do you see in the video?
+      👂 **OIGO** (I hear): What sounds do you hear?
+      ✋ **SIENTO** (I feel): What emotions do you observe?
+      👃 **HUELO** (I smell): What might you smell if you were there?
+      👅 **PRUEBO** (I taste): What foods/drinks do you see?
+
+    observation_questions:
+      - sense: "VEO"
+        prompt: "¿Qué lugares de la escuela ves en el video?"
+        example: "Veo la biblioteca, la cafetería, el gimnasio..."
+
+      - sense: "OIGO"
+        prompt: "¿Qué palabras o frases escuchas que usan ESTAR o IR?"
+        example: "Escucho 'estoy en la clase' y 'voy a la biblioteca'..."
+
+      - sense: "SIENTO"
+        prompt: "¿Cómo están los estudiantes? (emocionalmente)"
+        example: "Los estudiantes están contentos, cansados, emocionados..."
+
+      - sense: "COMPARISON"
+        prompt: "¿En qué es diferente esta escuela de tu escuela?"
+        example: "En España, los estudiantes van a casa para comer..."
+
+  post_viewing_discussion:
+    questions:
+      - "¿Qué observaste sobre las rutinas de los estudiantes españoles?"
+      - "¿Qué lugares en la escuela son similares a nuestra escuela?"
+      - "¿Te gustaría estudiar en una escuela española? ¿Por qué?"
+
+# =============================================================================
+# INTERACTIVE GAME: Jeopardy-Style Review (Like PDF Example)
+# =============================================================================
+
+review_game:
+  title: "🎮 ¡JEOPARDY! - Locations & Plans"
+  description: "Test your knowledge in game show format"
+
+  categories:
+    - category: "ESTAR - 100 points"
+      questions:
+        - q: "Complete: Yo _____ en la clase."
+          a: "estoy"
+        - q: "Complete: Tú _____ en la biblioteca."
+          a: "estás"
+        - q: "Complete: Ella _____ en el gimnasio."
+          a: "está"
+
+    - category: "ESTAR - 200 points"
+      questions:
+        - q: "Translate: I am in the cafeteria"
+          a: "Estoy en la cafetería"
+        - q: "Translate: We are in Spanish class"
+          a: "Estamos en la clase de español"
+
+    - category: "IR - 100 points"
+      questions:
+        - q: "Complete: Yo _____ a la biblioteca."
+          a: "voy"
+        - q: "Complete: Ellos _____ al gimnasio."
+          a: "van"
+
+    - category: "IR + A + INFINITIVE - 200 points"
+      questions:
+        - q: "Translate: I'm going to study"
+          a: "Voy a estudiar"
+        - q: "Translate: We're going to eat"
+          a: "Vamos a comer"
+
+    - category: "LOCATIONS - 100 points"
+      questions:
+        - q: "Where do you eat lunch at school?"
+          a: "la cafetería"
+        - q: "Where do you check out books?"
+          a: "la biblioteca"
+
+    - category: "WILD CARD - 300 points"
+      questions:
+        - q: "Create a sentence: Where are you going after school AND what are you going to do?"
+          a: "Example: Voy a la biblioteca y voy a estudiar"
+
+# =============================================================================
+# COMMUNICATIVE ACTIVITY: Information Gap
+# =============================================================================
+
+communicative_activity:
+  title: "👥 Partner Activity: ¿Dónde está? ¿Adónde va?"
+  type: "information_gap"
+  duration: "15 minutes"
+
+  setup:
+    instructions: |
+      Work with a partner. Each of you has HALF of the information about 6 students.
+      Ask and answer questions to complete your chart.
+
+      **Partner A asks:** ¿Dónde está María ahora?
+      **Partner B answers:** María está en la biblioteca.
+      **Partner A asks:** ¿Adónde va después?
+      **Partner B answers:** Va a ir a la cafetería.
+
+      Then switch roles!
+
+  student_scenarios:
+    - name: "María"
+      partner_a_has: "current location"
+      partner_b_has: "future plans"
+      current: "está en la biblioteca"
+      future: "va a ir a la cafetería"
+
+    - name: "Carlos"
+      partner_a_has: "future plans"
+      partner_b_has: "current location"
+      current: "está en el gimnasio"
+      future: "va a estudiar en casa"
+
+    - name: "Ana"
+      partner_a_has: "current location"
+      partner_b_has: "future plans"
+      current: "está en la clase de arte"
+      future: "va a practicar piano"
+
+  reflection_questions:
+    - "¿Qué fue fácil en esta actividad?"
+    - "¿Qué fue difícil?"
+    - "¿Usaste ESTAR e IR correctamente?"
+
+# =============================================================================
+# MAIN PRESENTATION ACTIVITY: Data Collection (Interpersonal)
+# =============================================================================
+
+main_activity:
+  title: "📊 Encuesta de Clase: Our Daily Routines"
+  type: "data_collection_survey"
+  duration: "20 minutes"
+
+  description: |
+    You'll interview 5 classmates to find out:
+    1. Where they are right now (duh, in Spanish class!)
+    2. Where they go after this class
+    3. What they're going to do after school today
+
+    Then we'll create a class data display showing our collective routine!
+
+  interview_questions:
+    - question_id: "survey_q1"
+      prompt: "¿Dónde estás ahora?"
+      expected_answer: "Estoy en la clase de español"
+      note: "This is a joke question - everyone is here!"
+
+    - question_id: "survey_q2"
+      prompt: "¿Adónde vas después de esta clase?"
+      expected_structures: ["voy a...", "location vocabulary"]
+      examples:
+        - "Voy a la clase de matemáticas"
+        - "Voy a la cafetería"
+        - "Voy al gimnasio"
+
+    - question_id: "survey_q3"
+      prompt: "¿Qué vas a hacer después de la escuela hoy?"
+      expected_structures: ["voy a + infinitive"]
+      examples:
+        - "Voy a estudiar en casa"
+        - "Voy a practicar deportes"
+        - "Voy a trabajar"
+
+  data_collection_chart:
+    columns:
+      - "Nombre del compañero"
+      - "¿Adónde va después?"
+      - "¿Qué va a hacer?"
+
+    example_entry:
+      - "Miguel"
+      - "Va a la biblioteca"
+      - "Va a estudiar para un examen"
+
+  class_synthesis:
+    instructions: |
+      After collecting data, we'll create a class chart showing:
+      - Most popular location after class
+      - Most common after-school activities
+      - How our routines reflect our identities as students
+
+    discussion_prompt: "What does our class data tell us about WHO WE ARE as a group?"
+
+# =============================================================================
+# CLOSURE: Exit Ticket (Formative Assessment)
+# =============================================================================
+
+closure:
+  title: "🎯 Exit Ticket: Reflect and Apply"
+  duration: "5 minutes"
+
+  writing_prompt:
+    instructions: |
+      Write a short paragraph (5-6 sentences) answering this question:
+
+      **¿Cómo refleja tu rutina diaria tu identidad?**
+      (How does your daily routine reflect your identity?)
+
+      Use:
+      - At least 3 forms of ESTAR
+      - At least 2 examples of IR + A + infinitive
+      - Vocabulary from this lesson
+
+    rubric: |
+      **Scoring Guide:**
+      - ✓+ Exceeds: Uses structures accurately, rich detail, strong personal connection
+      - ✓ Meets: Uses structures with minor errors, adequate detail
+      - ✓- Approaching: Attempts structures, needs more development
+
+    example_response: |
+      Mi rutina refleja quien soy. Por las mañanas, **estoy** en la clase de matemáticas porque me gustan los números. Después, **voy** a la biblioteca donde **estoy** tranquila y puedo concentrarme. Mis amigos **están** en la cafetería, pero yo prefiero estudiar. Después de la escuela, **voy a practicar** voleibol porque el deporte es importante para mí. Mi horario muestra que **soy** una estudiante dedicada y una atleta. **Estoy** orgullosa de mi rutina.
+
+# =============================================================================
+# DIFFERENTIATION & EXTENSIONS
+# =============================================================================
+
+differentiation:
+  for_heritage_speakers:
+    challenge: "Write about a family member's daily routine in your heritage country. Compare/contrast with US school routines."
+    focus: "Practice formal register and academic vocabulary"
+
+  for_struggling_learners:
+    support: "Provide sentence frames and word bank"
+    scaffolds:
+      - "Estoy en _____________"
+      - "Voy a _____________ después de clase"
+      - "Voy a _____________ (infinitive)"
+
+  for_advanced_learners:
+    extension: "Research a school in a Spanish-speaking country. Create a video comparing a day in your life vs. a student there."
+
+# =============================================================================
+# HOMEWORK / INDEPENDENT PRACTICE
+# =============================================================================
+
+homework:
+  title: "📝 Tarea: Mi Horario Visual"
+  description: |
+    Create a visual schedule of your typical school day. Include:
+
+    1. **Timeline**: Show 6-8 times during your day
+    2. **Locations**: Where are you at each time? (Use ESTAR)
+    3. **Activities**: What are you doing/going to do? (Use IR + A + infinitive)
+    4. **Reflection**: Write 3-4 sentences explaining how your schedule reflects your identity
+
+    **Format Options:**
+    - Digital infographic (Canva, Google Slides)
+    - Hand-drawn poster
+    - Comic strip format
+    - Photo collage with captions
+
+  requirements:
+    - "Use at least 5 different forms of ESTAR"
+    - "Use at least 5 examples of IR + A + infinitive"
+    - "Include at least 8 vocabulary words from this lesson"
+    - "Write a reflection paragraph (4-5 sentences)"
+
+  rubric_link: "See detailed rubric on Google Classroom"
+
+# =============================================================================
+# TEACHER NOTES
+# =============================================================================
+
+teacher_notes:
+  pacing_guide: |
+    **Day 1 (50 min):**
+    - Pre-teaching (5 min)
+    - Grammar: ESTAR (15 min)
+    - Embedded Reading Level 1-2 (15 min)
+    - Fill-in practice (10 min)
+    - Exit ticket (5 min)
+
+    **Day 2 (50 min):**
+    - Review ESTAR (5 min)
+    - Grammar: IR + A + infinitive (15 min)
+    - Video activity (15 min)
+    - Communicative activity (15 min)
+
+    **Day 3 (50 min):**
+    - Jeopardy review game (15 min)
+    - Main activity: Data collection (25 min)
+    - Closure & Exit ticket (10 min)
+
+  materials_needed:
+    - "Projector for video"
+    - "Handouts: Grammar charts, reading passages, data collection sheets"
+    - "Optional: Jeopardy game slides"
+    - "Student devices for digital exit ticket"
+
+  assessment_opportunities:
+    - "Formative: Fill-in grammar practice"
+    - "Formative: Reading comprehension questions"
+    - "Formative: Exit ticket"
+    - "Summative: Communicative interview (can be recorded)"
+    - "Summative: Homework visual schedule project"

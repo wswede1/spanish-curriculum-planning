@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+.env 2.example
+
+# Output (generated files - can be regenerated)
+output/*.md
+output/*.json
+output/*.html
+# Keep .gitkeep files
+!output/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+test_*.py
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup/duplicate files
+* 2.py
+* 2.*
+api 2.py
+
+# Generated scripts (outside of scripts/)
+generate_*.py
+list_*.py
+gamification_*.html
+

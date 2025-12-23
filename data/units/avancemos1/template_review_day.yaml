@@ -1,0 +1,310 @@
+# TEMPLATE: Review/Practice Day
+# Pattern: Bell Ringer → Station Rotations → Games → Exit Ticket
+# Use this template for reviewing and reinforcing previously taught content
+
+unit:
+  title: "Unidad 2: En la escuela"
+  level: 1
+  unit_number: "2.2"
+  duration_weeks: 1
+  thematic_question: "¿Cómo consolido mi aprendizaje?"
+
+lessons:
+  - number: "2.2.review"
+    title: "Día de Repaso: [TOPIC NAME HERE]"
+    essential_question: "¿Cómo demuestro lo que he aprendido?"
+    target_grammar:
+      - "[Grammar structures being reviewed]"
+    vocabulary:
+      - "[Vocabulary being reviewed]"
+    cultural_connection: "[Review cultural connections from previous lessons]"
+
+    objectives:
+      - can_do: "I can use vocabulary and grammar from this unit in multiple contexts"
+        proficiency_level: "Novice Mid"
+        mode: "Interpersonal"
+      - can_do: "I can identify my strengths and areas for improvement"
+        proficiency_level: "Novice Mid"
+        mode: "Interpersonal"
+
+    stations:
+      - name: "🔔 Bell Ringer: Self-Assessment"
+        type: "warm-up"
+        duration_min: 5
+        description: |
+          ## 🔔 Autoevaluación: ¿Qué sé?
+
+          Antes de practicar, evalúa tu nivel actual de confianza.
+
+          ### Para cada objetivo, marca tu nivel:
+          1️⃣ = No entiendo todavía
+          2️⃣ = Entiendo un poco
+          3️⃣ = Entiendo pero necesito más práctica
+          4️⃣ = Entiendo bien y puedo usarlo
+          5️⃣ = Lo domino completamente
+
+          ### Objetivos de la unidad:
+          [INSERT UNIT OBJECTIVES - Example:]
+          - ☐ Puedo describir dónde estoy usando ESTAR (1-5)
+          - ☐ Puedo decir adónde voy usando IR (1-5)
+          - ☐ Puedo usar vocabulario de lugares escolares (1-5)
+          - ☐ Puedo expresar planes futuros con IR + A + infinitivo (1-5)
+
+          **Identifica tu área de enfoque para hoy:** ¿Qué necesitas practicar más?
+
+        questions:
+          short_answer:
+            - question_id: "self_assessment_focus"
+              question_text: "¿Qué objetivo necesitas practicar MÁS hoy? ¿Por qué? (2-3 oraciones)"
+              rubric: "Identifies specific learning goal, explains reasoning"
+              sample_response: "Necesito practicar más IR + A + infinitivo porque todavía confundo cuándo usar 'a' y cuándo no. Puedo decir 'voy a la biblioteca' pero 'voy a estudiar' es más difícil para mí. Voy a enfocarme en esto durante las estaciones."
+              min_words: 15
+              max_words: 60
+              target_structures: ["self-assessment", "goal-setting"]
+
+      - name: "🔄 Estación 1: Conjugation Race"
+        type: "practice"
+        duration_min: 10
+        description: |
+          ## 🔄 Carrera de Conjugaciones
+
+          **Formato:** Trabajo en parejas, competitivo pero colaborativo
+
+          ### Instrucciones:
+          1. Reciban una hoja con verbos sin conjugar
+          2. Conjuguen cada verbo para el sujeto indicado
+          3. Primera pareja que termina correctamente gana
+
+          ### Verbos para practicar:
+          [INSERT VERBS BEING REVIEWED]
+
+          **Ejemplo:**
+          ```
+          ESTAR
+          - yo: __________ (estoy)
+          - tú: __________ (estás)
+          - él/ella: __________ (está)
+          - nosotros: __________ (estamos)
+          - ellos: __________ (están)
+
+          IR
+          - yo: __________ (voy)
+          - tú: __________ (vas)
+          [etc.]
+          ```
+
+          ### Verificación:
+          Después de terminar, intercambien hojas con otra pareja y califiquen.
+          **Clave de respuestas en la mesa del profesor.**
+
+        questions:
+          multiple_choice:
+            - question_id: "conjugation_confidence"
+              question_text: "Después de esta actividad, ¿cómo te sientes sobre las conjugaciones?"
+              options:
+                - label: "A"
+                  text: "Muy confiado/a - las sé todas sin pensar"
+                  is_correct: true
+                - label: "B"
+                  text: "Confiado/a - algunas necesito verificar"
+                  is_correct: true
+                - label: "C"
+                  text: "Necesito más práctica con varias formas"
+                  is_correct: true
+                - label: "D"
+                  text: "Confundido/a - necesito ayuda adicional"
+                  is_correct: true
+              correct_answer: "Todas son correctas"
+              explanation: "Esta reflexión te ayuda a saber si necesitas más apoyo del profesor."
+
+      - name: "📝 Estación 2: Error Correction"
+        type: "practice"
+        duration_min: 10
+        description: |
+          ## 📝 Correción de Errores
+
+          **Objetivo:** Identificar y corregir errores comunes
+
+          ### Actividad:
+          Lee las oraciones con errores. Identifica el error y escribe la corrección.
+
+          ### Oraciones con errores:
+          [INSERT 8-10 SENTENCES WITH COMMON ERRORS]
+
+          **Ejemplos:**
+          1. ❌ Yo soy en la biblioteca.
+             → ✅ Yo ________ en la biblioteca.
+             → Explicación: Usamos ________ para locaciones, no SER.
+
+          2. ❌ Voy la cafetería.
+             → ✅ Voy ________ cafetería.
+             → Explicación: Necesitamos la preposición ________.
+
+          3. ❌ Estoy a estudiar.
+             → ✅ ________ a estudiar.
+             → Explicación: Para acciones futuras usamos ________, no ESTAR.
+
+          ### Categorías de errores:
+          - ESTAR vs SER
+          - IR + A + lugar
+          - IR + A + infinitivo
+          - Concordancia de género/número
+
+        questions:
+          short_answer:
+            - question_id: "error_pattern"
+              question_text: "¿Qué tipo de error cometes TÚ con más frecuencia? ¿Cómo puedes evitarlo? (3-4 oraciones)"
+              rubric: "Identifies personal error pattern, suggests strategy for improvement"
+              sample_response: "Yo cometo errores con ESTAR vs SER frecuentemente. Uso SER cuando debo usar ESTAR para locaciones. Para evitar esto, voy a recordar: ESTAR para lugares, SER para características. También puedo practicar más con flashcards."
+              min_words: 20
+              max_words: 70
+              target_structures: ["error analysis", "strategy"]
+
+      - name: "🎲 Estación 3: Sentence Builder Game"
+        type: "practice"
+        duration_min: 10
+        description: |
+          ## 🎲 Constructor de Oraciones
+
+          **Formato:** Juego con dados y tarjetas de palabras
+
+          ### Materiales:
+          - 3 dados de diferentes colores
+          - Tarjetas con sujetos, verbos, y complementos
+
+          ### Cómo jugar:
+          1. **Dado 1 (Azul):** Selecciona SUJETO
+             - 1-2: yo
+             - 3-4: tú
+             - 5-6: él/ella
+
+          2. **Dado 2 (Rojo):** Selecciona VERBO
+             - 1-2: ESTAR
+             - 3-4: IR a + lugar
+             - 5-6: IR a + infinitivo
+
+          3. **Dado 3 (Verde):** Selecciona LUGAR/ACCIÓN
+             - 1: biblioteca
+             - 2: gimnasio
+             - 3: cafetería
+             - 4: estudiar
+             - 5: practicar
+             - 6: comer
+
+          4. **Construye una oración correcta** con los elementos
+          5. **Verifica con tu grupo** - ¿es gramaticalmente correcta?
+          6. **Gana un punto** si la oración tiene sentido y es correcta
+
+          ### Ejemplos:
+          - Dados: yo (1) + IR a lugar (3) + biblioteca (1)
+            → Yo voy a la biblioteca
+
+          - Dados: ella (5) + ESTAR (1) + gimnasio (2)
+            → Ella está en el gimnasio
+
+        questions:
+          short_answer:
+            - question_id: "creative_sentence"
+              question_text: "Escribe tu oración más creativa del juego. ¿Por qué es interesante? (2-3 oraciones)"
+              rubric: "Original sentence, explains why interesting, correct grammar"
+              sample_response: "Mi oración más creativa fue 'Yo voy a estudiar en el gimnasio.' Es interesante porque normalmente no estudiamos en el gimnasio. Pero algunos atletas estudian allí antes de práctica."
+              min_words: 15
+              max_words: 60
+              target_structures: ["creative writing"]
+
+      - name: "🎮 Jeopardy Review Game"
+        type: "review"
+        duration_min: 15
+        description: |
+          ## 🎮 Jeopardy: Preguntas al revés
+
+          **Formato:** El profesor da la RESPUESTA, estudiantes crean la PREGUNTA
+
+          ### Categorías:
+          [INSERT 4-5 CATEGORIES BASED ON UNIT CONTENT]
+
+          **Ejemplo de categorías:**
+          1. **Conjugaciones** (100-500 puntos)
+          2. **Vocabulario** (100-500 puntos)
+          3. **Gramática en contexto** (100-500 puntos)
+          4. **Cultura** (100-500 puntos)
+
+          ### Ejemplo de juego:
+
+          **Categoría: Vocabulario - 200 puntos**
+          **Respuesta:** "Es un lugar donde como el almuerzo con mis amigos."
+          **Pregunta correcta:** "¿Qué es la cafetería?"
+
+          **Categoría: Conjugaciones - 300 puntos**
+          **Respuesta:** "La forma YO del verbo ESTAR"
+          **Pregunta correcta:** "¿Qué es estoy?"
+
+          ### Reglas:
+          - Deben formular la pregunta en español
+          - Equipos consultan antes de responder (15 segundos)
+          - Puntos dobles para Daily Doubles
+          - Pierde puntos por respuestas incorrectas
+
+        questions:
+          short_answer:
+            - question_id: "jeopardy_learning"
+              question_text: "¿Qué pregunta de Jeopardy fue más difícil para ti? ¿Por qué? ¿Qué aprendiste? (3-4 oraciones)"
+              rubric: "Identifies challenging question, explains difficulty, describes learning"
+              sample_response: "La pregunta más difícil fue sobre IR + A + infinitivo porque confundí la estructura con IR + A + lugar. Aprendí que necesito mirar si hay un VERBO después de 'a' o un LUGAR. Ahora entiendo mejor la diferencia. Voy a practicar más ejemplos."
+              min_words: 20
+              max_words: 80
+              target_structures: ["reflection", "grammar learning"]
+
+      - name: "🎯 Exit Ticket: Show What You Know"
+        type: "formative-assessment"
+        duration_min: 5
+        description: |
+          ## 🎯 Boleto de Salida: Demuestra lo aprendido
+
+          **Quick check:** Completa estas tareas para salir de clase
+
+          ### Tarea 1: Conjugación rápida
+          Conjuga estos verbos:
+          - Yo (estar): __________
+          - Tú (ir): __________
+          - Nosotros (estar): __________
+
+          ### Tarea 2: Oración completa
+          Escribe UNA oración usando:
+          - Un sujeto
+          - ESTAR o IR correctamente conjugado
+          - Vocabulario de esta unidad
+
+          ### Tarea 3: Meta para mañana
+          ¿Qué necesitas repasar en casa esta noche?
+
+        questions:
+          short_answer:
+            - question_id: "exit_conjugation"
+              question_text: "Conjuga: Yo (estar) _____, Tú (ir) _____, Nosotros (estar) _____"
+              rubric: "All three conjugations correct"
+              sample_response: "estoy, vas, estamos"
+              min_words: 1
+              max_words: 10
+              target_structures: ["conjugation"]
+
+            - question_id: "exit_sentence"
+              question_text: "Escribe UNA oración completa usando ESTAR o IR + vocabulario de la unidad."
+              rubric: "Complete sentence, correct conjugation, relevant vocabulary"
+              sample_response: "Yo estoy en la biblioteca estudiando para el examen de mañana."
+              min_words: 5
+              max_words: 20
+              target_structures: ["sentence construction"]
+
+            - question_id: "exit_goal"
+              question_text: "¿Qué necesitas repasar en casa esta noche?"
+              rubric: "Specific goal identified"
+              sample_response: "Necesito repasar las conjugaciones de IR porque todavía confundo 'voy' y 'va'."
+              min_words: 5
+              max_words: 30
+              target_structures: ["goal-setting"]
+
+    differentiation:
+      heritage_speakers: "Lead station activities, create additional Jeopardy questions, explain grammar concepts to peers in Spanish"
+      struggling_learners: "Provide conjugation charts at stations, allow use of notes during games, focus on one grammar point at a time"
+      advanced_learners: "Create original Jeopardy categories, teach mini-lesson to small group, complete all stations with complex sentences"

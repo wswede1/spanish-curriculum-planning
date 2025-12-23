@@ -1,0 +1,222 @@
+# TEMPLATE: Speaking/Communication Day
+# Pattern: Bell Ringer → Data Collection/Interviews → Gallery Walk → Numbered Heads Together
+# Use this template for interpersonal communication practice
+
+unit:
+  title: "Unidad 2: En la escuela"
+  level: 1
+  unit_number: "2.2"
+  duration_weeks: 1
+  thematic_question: "¿Cómo uso el español para conectarme con otros?"
+
+lessons:
+  - number: "2.2.speaking"
+    title: "Día de Comunicación: [TOPIC NAME HERE]"
+    essential_question: "¿Cómo expreso mis ideas en conversaciones auténticas?"
+    target_grammar:
+      - "[Insert target grammar structures for speaking practice]"
+    vocabulary:
+      - "[Vocabulary needed for this communication task]"
+    cultural_connection: "[How does this communication reflect cultural practices?]"
+
+    objectives:
+      - can_do: "I can ask and answer questions in conversations with classmates"
+        proficiency_level: "Novice Mid"
+        mode: "Interpersonal"
+      - can_do: "I can share information I collected with the class"
+        proficiency_level: "Novice Mid"
+        mode: "Presentational"
+
+    stations:
+      - name: "🔔 Bell Ringer: Quick Write"
+        type: "warm-up"
+        duration_min: 5
+        description: |
+          ## 🔔 Entrada: Preparación para hablar
+
+          Antes de hablar, organiza tus ideas por escrito.
+
+          ### Prompt de hoy:
+          **[INSERT TOPIC-SPECIFIC PROMPT]**
+
+          Ejemplo: "¿Qué haces durante un día típico en la escuela? Escribe 4-5 actividades."
+
+          ### Propósito:
+          Este "quick write" te da vocabulario y ideas ANTES de conversar. No es para calificación - es para PREPARACIÓN.
+
+          **Escribe en español tanto como puedas. Está bien usar algunas palabras en inglés si no sabes la palabra.**
+
+        questions:
+          short_answer:
+            - question_id: "bell_ringer_prep"
+              question_text: "[Insert bell ringer prompt here]"
+              rubric: "Ideas organized, attempt at Spanish, preparation for speaking"
+              sample_response: "[Sample response relevant to topic]"
+              min_words: 20
+              max_words: 60
+              target_structures: ["pre-speaking preparation"]
+
+      - name: "📊 Data Collection: Interviews"
+        type: "interpersonal"
+        duration_min: 20
+        description: |
+          ## 📊 Encuesta: Colecciona información de compañeros
+
+          **Objetivo:** Entrevistar a 4-5 compañeros para coleccionar datos
+
+          ### Preguntas de la encuesta:
+          [INSERT 3-5 INTERVIEW QUESTIONS HERE]
+
+          **Ejemplo de preguntas:**
+          1. ¿Qué clases tienes hoy?
+          2. ¿Cuál es tu clase favorita? ¿Por qué?
+          3. ¿Adónde vas después de la escuela?
+          4. ¿Qué actividades extracurriculares haces?
+          5. ¿Cuántas horas estudias cada noche?
+
+          ### Instrucciones:
+          1. **Prepara tu hoja de datos** con una tabla:
+             - Columna 1: Nombre del compañero
+             - Columnas 2-6: Una columna por cada pregunta
+
+          2. **Camina por la clase** y encuentra 4-5 compañeros diferentes
+
+          3. **Haz las preguntas EN ESPAÑOL** - usa tu hoja del bell ringer si necesitas ayuda
+
+          4. **Escucha activamente** - repite o pide clarificación si no entiendes
+             - "¿Puedes repetir?"
+             - "¿Puedes hablar más despacio?"
+             - "No entiendo '____'. ¿Qué significa?"
+
+          5. **Registra las respuestas** en tu tabla
+
+          ### Frases útiles:
+          - "¿Puedo hacerte unas preguntas?"
+          - "Gracias por tu tiempo."
+          - "Disculpa, tengo una pregunta más."
+
+        questions:
+          short_answer:
+            - question_id: "data_summary"
+              question_text: "Resume los datos que coleccionaste. ¿Qué patrones notaste? (4-5 oraciones)"
+              rubric: "Summarizes data collected, identifies patterns, uses target structures"
+              sample_response: "Entrevisté a 5 compañeros sobre sus clases favoritas. Tres estudiantes dijeron que matemáticas es su favorita. Dos prefieren inglés. También noté que todos tienen entre 5 y 7 clases por día. La mayoría estudia 2-3 horas cada noche."
+              min_words: 25
+              max_words: 80
+              target_structures: ["data summary", "patterns"]
+
+      - name: "🖼️ Gallery Walk: Share Findings"
+        type: "presentational"
+        duration_min: 15
+        description: |
+          ## 🖼️ Galería: Comparte tus hallazgos
+
+          **Objetivo:** Presentar tus datos visualmente y caminar para ver el trabajo de otros
+
+          ### Parte 1: Crea tu poster (7 min)
+          Usa papel de construcción o pizarra blanca para crear una visualización de tus datos:
+
+          **Opciones de formato:**
+          - Gráfica de barras
+          - Tabla con totales
+          - Diagrama de Venn
+          - Lista con porcentajes
+          - Infografía creativa
+
+          **Debe incluir:**
+          - Título de tu encuesta
+          - Nombres o número de participantes
+          - Datos resumidos claramente
+          - Al menos una conclusión ("Conclusión: La mayoría de...")
+
+          ### Parte 2: Gallery Walk (8 min)
+          1. Cuelga tu poster en la pared
+          2. Camina por la clase observando posters de otros
+          3. Toma notas sobre datos interesantes o sorprendentes
+          4. Prepárate para compartir una observación
+
+          **Mientras caminas, piensa:**
+          - ¿Qué datos son similares a los tuyos?
+          - ¿Qué datos son diferentes?
+          - ¿Qué aprendiste sobre la clase que no sabías antes?
+
+        questions:
+          multiple_choice:
+            - question_id: "gallery_observation"
+              question_text: "¿Qué comparación puedes hacer entre tus datos y los datos de otro grupo?"
+              options:
+                - label: "A"
+                  text: "Nuestros datos son muy similares"
+                  is_correct: true
+                - label: "B"
+                  text: "Nuestros datos son muy diferentes"
+                  is_correct: true
+                - label: "C"
+                  text: "Algunos aspectos son similares, otros son diferentes"
+                  is_correct: true
+              correct_answer: "Todas son correctas"
+              explanation: "Cualquier observación es válida si puedes dar ejemplos específicos."
+
+          short_answer:
+            - question_id: "gallery_reflection"
+              question_text: "¿Qué aprendiste sobre la clase que no sabías antes? Da ejemplos específicos. (3-4 oraciones)"
+              rubric: "Specific observations from gallery walk, makes connections, thoughtful reflection"
+              sample_response: "Aprendí que muchos estudiantes en la clase prefieren ciencias. No sabía eso antes. También vi que la mayoría estudia más de 2 horas cada noche. Esto me hace sentir mejor porque yo también estudio mucho."
+              min_words: 20
+              max_words: 70
+              target_structures: ["reflection", "observations"]
+
+      - name: "🔢 Numbered Heads Together: Class Discussion"
+        type: "interpersonal"
+        duration_min: 10
+        description: |
+          ## 🔢 Cabezas Numeradas: Discusión de clase
+
+          **Formato:** Grupos de 4, cada persona tiene un número (1-4)
+
+          ### Cómo funciona:
+          1. **Profesor hace una pregunta** sobre los datos de la clase
+          2. **Grupos discuten** (2 min) - todos contribuyen ideas
+          3. **Profesor llama un número** (1, 2, 3, o 4)
+          4. **Persona con ese número responde** por el grupo
+          5. Puntos para respuestas completas en español
+
+          ### Preguntas de discusión:
+          [INSERT 3-4 DISCUSSION QUESTIONS RELEVANT TO DATA]
+
+          **Ejemplos:**
+          - "¿Qué dice la data sobre nuestra clase como comunidad?"
+          - "¿Cómo son similares o diferentes ustedes?"
+          - "¿Qué patrones notaron en los datos?"
+          - "¿Hay algo sorprendente en los resultados?"
+
+          ### Estrategias para grupos:
+          - Asegúrense de que todos entiendan la respuesta
+          - Practiquen decir la respuesta juntos
+          - Ayúdense con vocabulario
+          - Cada persona debe poder explicar la respuesta del grupo
+
+          **Recuerda:** El objetivo es que TODOS aprendan, no solo una persona.
+
+        questions:
+          short_answer:
+            - question_id: "group_response"
+              question_text: "Resume la respuesta de tu grupo a una de las preguntas de discusión. (3-4 oraciones)"
+              rubric: "Complete response, uses data as evidence, group collaboration evident"
+              sample_response: "Nuestro grupo discutió qué dice la data sobre nuestra clase. Decidimos que somos una clase muy académica porque todos estudian mucho. También somos diversos porque tenemos diferentes clases favoritas. La data muestra que somos estudiantes dedicados."
+              min_words: 20
+              max_words: 70
+              target_structures: ["group discussion", "data analysis"]
+
+            - question_id: "speaking_self_assess"
+              question_text: "¿Cómo fue tu participación hoy en las conversaciones? ¿Qué hiciste bien? ¿Qué puedes mejorar? (4-5 oraciones)"
+              rubric: "Honest self-assessment, specific examples, growth mindset"
+              sample_response: "Hoy participé bastante en las entrevistas. Hice todas las preguntas en español sin mirar mis notas. Me sentí nervioso/a al principio pero después fue más fácil. Para mejorar, necesito escuchar mejor cuando otros hablan rápido. También quiero usar más expresiones como 'qué interesante' durante conversaciones."
+              min_words: 25
+              max_words: 90
+              target_structures: ["self-assessment", "speaking reflection"]
+
+    differentiation:
+      heritage_speakers: "Lead group discussions, model academic language for data analysis, create follow-up questions for interview"
+      struggling_learners: "Provide sentence frames for interview questions, allow recording data in English then translate, pair with supportive partner"
+      advanced_learners: "Add follow-up questions to interview, analyze data quantitatively, present findings with chart/graph to whole class"
